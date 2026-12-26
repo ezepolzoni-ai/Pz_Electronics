@@ -1,0 +1,1391 @@
+<!DOCTYPE html>
+<html lang="es-AR" data-tema="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pz Electronics: iPhone y productos Apple por encargo en Córdoba</title>
+<meta name="description" content="iPhone sellados y usados, Mac, iPad, Watch y AirPods originales por encargo en Córdoba, Argentina. Armá tu pedido y envialo por WhatsApp. Garantía de 30 días.">
+<meta name="theme-color" content="#E6EDEF">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Pz Electronics">
+<meta property="og:title" content="Pz Electronics: iPhone y productos Apple por encargo">
+<meta property="og:description" content="Elegí modelo, color y capacidad, y mandá tu pedido por WhatsApp. Equipos originales, sellados y usados, con 30 días de garantía.">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Cuando publiques la página, completá estas dos líneas y sacales los signos de comentario:
+<meta property="og:url" content="https://TU-DOMINIO/">
+<meta property="og:image" content="https://TU-DOMINIO/fotos/portada.jpg">
+-->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FFC61A'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='900' font-size='16' text-anchor='middle' fill='%230C2A33'%3EPz%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Hanken+Grotesk:wght@400..800&display=swap">
+<script>
+/* Aplica el tema antes de dibujar la página, para que no parpadee */
+(function(){
+  var t=null; try{t=localStorage.getItem('pz-tema')}catch(e){}
+  if(t!=='claro'&&t!=='oscuro') t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'oscuro':'claro';
+  document.documentElement.dataset.tema=t;
+})();
+</script>
+<style>
+/* ---------- Colores y medidas ---------- */
+:root{
+  --fondo:#E6EDEF; --sup:#F9FBFB; --sup2:#D9E4E7; --tinta:#0C2A33; --tinta2:#425C65; --linea:#B9C9CE; --borde:#6F8890;
+  --marca:#0E5F72; --cinta:#FFC61A; --cinta2:#EFB000; --sobre-cinta:#0C2A33; --error:#A3281B;
+  --titulo:"Anybody","Arial Black",system-ui,sans-serif;
+  --texto:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ancho:1180px; --lado:clamp(1rem,4vw,2.5rem); --cabecera:4.25rem;
+  --suave:cubic-bezier(.2,.8,.2,1);
+  color-scheme:light;
+}
+[data-tema="oscuro"]{
+  --fondo:#0A2730; --sup:#11363F; --sup2:#184650; --tinta:#EDF5F6; --tinta2:#A9C3C9; --linea:#2B5561; --borde:#7E9DA6;
+  --marca:#7DD0E0; --error:#FFB4A8;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scrollbar-gutter:stable;scroll-behavior:smooth;scroll-padding-top:var(--cabecera);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:400 1.0625rem/1.55 var(--texto);overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure,fieldset,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+fieldset{border:0;min-width:0}
+h1,h2,h3{font-family:var(--titulo);font-stretch:112%;font-weight:800;line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(1.75rem,5.4vw,3rem)}
+h3{font-size:1.15rem;letter-spacing:-.01em;line-height:1.2}
+p{max-width:62ch;text-wrap:pretty}
+a{color:var(--marca);text-underline-offset:.2em}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+img,svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px;border-radius:6px}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.saltar{position:fixed;left:1rem;top:-5rem;z-index:60;background:var(--cinta);color:var(--sobre-cinta);padding:.75rem 1rem;border-radius:8px;font-weight:700}
+.saltar:focus{top:1rem}
+.caja{width:100%;max-width:calc(var(--ancho) + 2*var(--lado));margin-inline:auto;padding-inline:var(--lado)}
+.seccion{padding-block:clamp(3.5rem,9vw,7rem)}
+.intro{display:grid;gap:.85rem;margin-bottom:clamp(1.5rem,4vw,2.75rem)}
+.intro p,.nota{color:var(--tinta2)}
+.nota{font-size:.95rem}
+/* Marcador de dato faltante */
+.falta{background:var(--cinta);color:var(--sobre-cinta);font:700 .82em/1.35 var(--texto);letter-spacing:0;padding:.12em .4em;border-radius:4px;outline:1px dashed var(--sobre-cinta);outline-offset:-2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+/* ---------- Botones ---------- */
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.25rem;padding:.7rem 1.4rem;border:2px solid transparent;border-radius:14px;font-weight:750;line-height:1.2;text-decoration:none;text-align:center;transition:transform .18s var(--suave)}
+.boton:active{transform:scale(.97)}
+.boton-cinta{background:var(--cinta);color:var(--sobre-cinta)}
+.boton-linea{background:transparent;border-color:var(--borde);color:var(--tinta)}
+@media(hover:hover){.boton:hover{transform:translateY(-2px)}.boton-cinta:hover{background:var(--cinta2)}.boton-linea:hover{border-color:var(--tinta)}}
+.boton svg{width:1.35rem;height:1.35rem;flex:none}
+.enlace{background:none;border:0;padding:.6rem 0;min-height:2.75rem;font-weight:700;color:var(--marca);text-decoration:underline;text-underline-offset:.25em}
+
+/* ---------- Cabecera ---------- */
+.cabecera{position:sticky;top:0;z-index:30;background:var(--fondo);border-bottom:1px solid var(--linea)}
+.cabecera .caja{display:flex;align-items:center;gap:.6rem;min-height:var(--cabecera)}
+.logo{display:flex;align-items:center;gap:.5rem;color:var(--tinta);text-decoration:none;font:800 1.05rem/1 var(--titulo);font-stretch:108%;margin-right:auto;min-height:2.75rem}
+.logo b{background:var(--cinta);color:var(--sobre-cinta);padding:.5rem .7rem;font-weight:900;clip-path:polygon(0 0,100% 0,94% 17%,100% 33%,94% 50%,100% 67%,94% 83%,100% 100%,0 100%,6% 83%,0 67%,6% 50%,0 33%,6% 17%)}
+.menu{display:flex;gap:1.35rem;margin-right:.5rem}
+.menu a{color:var(--tinta);text-decoration:none;font-weight:600;font-size:.98rem;padding:.6rem 0}
+.menu a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.icono{display:grid;place-items:center;width:2.75rem;height:2.75rem;border:0;border-radius:12px;background:var(--sup2);flex:none}
+.icono svg{width:1.3rem;height:1.3rem}
+.btn-pedido{display:flex;align-items:center;gap:.5rem;height:2.75rem;padding:0 .9rem;border:0;border-radius:12px;background:var(--tinta);color:var(--fondo);font-weight:700;white-space:nowrap}
+.btn-pedido span{display:grid;place-items:center;min-width:1.5rem;height:1.5rem;padding:0 .3rem;border-radius:7px;background:var(--cinta);color:var(--sobre-cinta);font-size:.85rem;font-variant-numeric:tabular-nums}
+.btn-menu{display:none}
+.luna{display:none}[data-tema="oscuro"] .luna{display:block}[data-tema="oscuro"] .sol{display:none}
+@media(max-width:1079px){
+  .btn-menu{display:grid}
+  .menu{position:absolute;inset:100% 0 auto;flex-direction:column;gap:0;margin:0;background:var(--fondo);border-bottom:1px solid var(--linea);padding:.5rem var(--lado) 1rem;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s}
+  .menu.abierto{visibility:visible;opacity:1;transform:none}
+  .menu a{padding:.8rem 0;font-size:1.1rem}
+}
+@media(max-width:430px){.logo i{display:none}}
+.logo i{font-style:normal}
+
+/* ---------- Portada ---------- */
+.portada{position:relative;overflow:clip;isolation:isolate}
+.portada .caja{display:grid;gap:1.5rem;padding-top:clamp(2rem,6vw,4.5rem);padding-bottom:clamp(3rem,8vw,6rem);align-items:center}
+.portada-texto{display:grid;gap:1.35rem;justify-items:start;position:relative;z-index:2}
+h1{font-size:clamp(2rem,9.4vw,4.1rem);font-weight:900;line-height:.98;letter-spacing:-.03em}
+.pal{display:inline-block;overflow:clip;overflow-clip-margin:.06em;vertical-align:top;padding-block:.06em .12em;margin-block:-.06em -.12em}
+.pal span{display:inline-block;animation:subir .85s var(--suave) backwards;animation-delay:calc(var(--i)*70ms)}
+@keyframes subir{from{transform:translateY(115%) rotate(5deg)}}
+.portada-texto>p{font-size:1.15rem;color:var(--tinta2);max-width:44ch}
+.acciones{display:flex;flex-wrap:wrap;gap:.75rem}
+.escena{position:relative;display:grid;place-items:center;min-height:clamp(480px,56vw,620px);perspective:1100px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.escena:active{cursor:grabbing}
+.rollo{position:absolute;z-index:-1;left:50%;top:50%;width:260vw;height:clamp(84px,11vw,132px);margin:calc(clamp(84px,11vw,132px)/-2) 0 0 -130vw;transform:rotate(-9deg);pointer-events:none}
+.rollo div{height:100%;background:var(--cinta);color:var(--sobre-cinta);display:flex;align-items:center;justify-content:center;gap:3rem;white-space:nowrap;overflow:hidden;font:900 clamp(1.5rem,3.4vw,2.6rem)/1 var(--titulo);font-stretch:130%;border-block:5px solid var(--cinta2);animation:desenrollar 1.1s .25s var(--suave) backwards;transform-origin:100% 50%}
+@keyframes desenrollar{from{transform:scaleX(0)}}
+.tel{--w:clamp(188px,21vw,244px);width:var(--w);height:calc(var(--w)*2.04);position:relative;transform-style:preserve-3d;border:0;background:none;padding:0;color:inherit;cursor:inherit;will-change:transform}
+.tel:focus-visible{outline-offset:14px;border-radius:30px}
+.tel>*{position:absolute;inset:0;border-radius:calc(var(--w)*.17)}
+.tel .canto{background:#86B4BF;transform:translateZ(var(--z))}
+.tel .canto.borde{background:#A9CDD5}
+.tel .frente{transform:translateZ(11.6px);backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#071A20;padding:4%}
+.tel .dorso{transform:rotateY(180deg) translateZ(11.6px);backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#1B7C93;box-shadow:inset 0 0 0 2px #4DA6BA}
+.pantalla{position:relative;height:100%;border-radius:calc(var(--w)*.135);overflow:hidden;background:#0F4A59;color:#fff;display:flex;flex-direction:column;align-items:center;font-family:var(--titulo)}
+.pantalla::before{content:"";position:absolute;width:120%;aspect-ratio:1;border-radius:36%;background:#FFC61A;left:-32%;bottom:-24%;transform:rotate(24deg)}
+.pantalla::after{content:"";position:absolute;width:86%;aspect-ratio:1;border-radius:36%;background:#1B7C93;right:-40%;bottom:6%;transform:rotate(-18deg)}
+.pantalla>*{position:relative;z-index:1}
+.isla{width:29%;height:4.6%;border-radius:99px;background:#040E12;margin-top:4.5%}
+.hora{font-size:calc(var(--w)*.25);font-weight:800;font-stretch:80%;line-height:1;margin-top:13%}
+.dia{font:600 calc(var(--w)*.062)/1.4 var(--texto)}
+.aviso-tel{margin-top:auto;margin-bottom:9%;width:88%;background:#F9FBFB;color:#0C2A33;border-radius:calc(var(--w)*.07);padding:4.5% 5.5%;text-align:left;font:500 calc(var(--w)*.058)/1.35 var(--texto)}
+.aviso-tel b{display:block}
+.modulo{position:absolute;left:7%;top:3.5%;width:45%;aspect-ratio:1;border-radius:29%;background:#2A90A8;box-shadow:inset 0 0 0 2px #56AEC1}
+.modulo i{position:absolute;width:37%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 38% 34%,#5A7C88 0 9%,#0A161B 12% 46%,#1D3038 48%);box-shadow:0 0 0 3px #A9CDD5}
+.pista{position:absolute;bottom:0;font-size:.92rem;color:var(--tinta2);background:var(--fondo);padding:.15rem .6rem;border-radius:6px;max-width:none;pointer-events:none}
+.pista .tactil{display:none}
+@media(hover:none){.pista .tactil{display:inline}.pista .mouse{display:none}}
+@media(min-width:900px){.portada .caja{grid-template-columns:1.12fr .88fr}.rollo{transform:rotate(-58deg)}}
+
+/* ---------- Ilustraciones ---------- */
+.dib{width:100%;height:100%;overflow:visible}
+.dib .c{fill:var(--c);transition:fill .5s;stroke:color-mix(in srgb,var(--c) 55%,#7F949B);stroke-width:1.5}
+.dib .cc{fill:color-mix(in srgb,var(--c) 84%,#fff);transition:fill .5s;stroke:color-mix(in srgb,var(--c) 60%,#7F949B);stroke-width:1}
+.dib .luz{fill:url(#luz);pointer-events:none}
+.foto{width:100%;height:100%;object-fit:contain}
+
+/* ---------- Catálogo ---------- */
+.filtros{display:grid;gap:.75rem;margin-bottom:1.5rem}
+.fila-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{min-height:2.75rem;padding:.4rem 1rem;border:1.5px solid var(--borde);border-radius:10px;background:transparent;font-weight:650}
+.chip[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:var(--fondo)}
+.condiciones .chip{border-style:dashed}
+.condiciones .chip[aria-pressed="true"]{border-style:solid}
+.grilla{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;perspective:1400px}
+@media(min-width:700px){.grilla{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}}
+@media(min-width:1000px){.grilla{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tarjeta{position:relative;height:100%;display:flex;flex-direction:column;border-radius:20px;background:var(--sup);overflow:hidden;transition:transform .35s var(--suave);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.tarjeta.activa{transition-duration:.08s}
+.tarjeta::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.5),transparent 52%)}
+[data-tema="oscuro"] .tarjeta::after{background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.2),transparent 52%)}
+.tarjeta.activa::after{opacity:1}
+.t-dib{aspect-ratio:1/.92;padding:12% 10% 6%;background:color-mix(in srgb,var(--c) 24%,var(--sup2))}
+.t-info{display:flex;flex-direction:column;gap:.3rem;padding:.9rem;flex:1}
+.t-info h3{font-size:clamp(.98rem,3.6vw,1.12rem)}
+.cond{font-size:.88rem;font-weight:650;color:var(--tinta2)}
+.t-precio{font-weight:700;font-variant-numeric:tabular-nums;margin-bottom:.5rem}
+.t-info button{margin-top:auto;min-height:2.75rem;border:0;border-radius:10px;background:var(--sup2);font-weight:700}
+.t-info button::before{content:"";position:absolute;inset:0;z-index:1}
+.t-info button:focus-visible{outline-offset:-3px}
+@media(hover:hover){.tarjeta:hover button{background:var(--cinta);color:var(--sobre-cinta)}}
+.mas{display:flex;justify-content:center;margin-top:1.5rem}
+
+/* ---------- Configurador ---------- */
+.config{background:var(--sup)}
+.config-grid{display:grid;gap:1.75rem}
+.mesa{position:relative;border-radius:28px;background:color-mix(in srgb,var(--c) 32%,var(--sup2));transition:background-color .5s;overflow:hidden;display:grid;grid-template-rows:1fr auto;perspective:900px}
+.mesa-dib{height:clamp(230px,62vw,430px);padding:1.5rem}
+.mesa-dib>div{width:100%;height:100%;transition:transform .3s var(--suave);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.etiqueta{background:var(--cinta);color:var(--sobre-cinta);padding:1rem 1.25rem;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:.35rem 1rem}
+.etiqueta p{font-weight:600;line-height:1.35}
+.etiqueta strong{font:800 1.15rem/1.2 var(--titulo);display:block}
+.precio{font:900 clamp(1.5rem,5vw,2.1rem)/1.1 var(--titulo);font-variant-numeric:tabular-nums}
+.etiqueta .falta{background:var(--sobre-cinta);color:var(--cinta);outline-color:var(--cinta);font-size:1.05rem}
+.precio small{display:block;font:600 .85rem/1.35 var(--texto)}
+.pasos{display:grid;gap:1.6rem;align-content:start}
+.pasos legend,.pasos .rotulo{font:750 1.05rem/1.3 var(--texto);padding:0;margin-bottom:.65rem;display:block}
+.pasos legend output{font-weight:500;color:var(--tinta2)}
+select{width:100%;min-height:3.25rem;padding:.6rem 2.6rem .6rem 1rem;border:1.5px solid var(--borde);border-radius:12px;font-weight:650;appearance:none;-webkit-appearance:none;background:var(--fondo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%237E959C' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 1rem center/.8rem}
+.muestras{display:flex;flex-wrap:wrap;gap:.6rem}
+.muestra{position:relative}
+.muestra input,.pildora input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.muestra i{display:block;width:2.9rem;height:2.9rem;border-radius:14px;background:var(--m);border:1.5px solid var(--borde);transition:transform .2s var(--suave)}
+.muestra input:checked+i{box-shadow:0 0 0 3px var(--sup),0 0 0 6px var(--tinta);transform:scale(.9)}
+.muestra input:focus-visible+i,.pildora input:focus-visible+span{outline:3px solid var(--marca);outline-offset:7px}
+.pildora input:focus-visible+span{outline-offset:3px}
+.pildoras{display:flex;flex-wrap:wrap;gap:.6rem}
+.pildora{position:relative}
+.pildora span{display:flex;align-items:center;min-height:2.9rem;padding:.45rem 1.05rem;border:1.5px solid var(--borde);border-radius:12px;font-weight:650}
+.pildora input:checked+span{background:var(--tinta);border-color:var(--tinta);color:var(--fondo)}
+.extras{display:grid;gap:.5rem}
+.extra{display:flex;align-items:center;gap:.8rem;min-height:3rem;padding:.6rem .9rem;border:1.5px solid var(--borde);border-radius:12px;cursor:pointer;font-weight:600}
+.extra input{width:1.25rem;height:1.25rem;accent-color:var(--marca);flex:none;margin:0}
+.extra span:last-child{margin-left:auto;text-align:right;font-weight:500;font-size:.95rem}
+.extra:has(input:checked){border-color:var(--tinta);background:var(--fondo)}
+@media(min-width:900px){.config-grid{grid-template-columns:1.1fr .9fr;gap:3rem}.mesa{position:sticky;top:calc(var(--cabecera) + 1.25rem);align-self:start}}
+
+/* ---------- Test ---------- */
+.test{background:var(--cinta);color:var(--sobre-cinta);--tinta:#0C2A33;--marca:#0C2A33;--borde:#0C2A33}
+.test-grid{display:grid;gap:2rem}
+.test .intro{margin:0;align-content:start}
+.test .intro p{color:inherit}
+.barra{height:12px;border-radius:6px;background:rgba(12,42,51,.2);overflow:hidden;margin-bottom:.6rem}
+.barra div{height:100%;background:#0C2A33;border-radius:6px;transform-origin:0 50%;transform:scaleX(0);transition:transform .5s var(--suave)}
+.test-panel h3{font-size:clamp(1.35rem,4vw,1.9rem);margin:1rem 0 1.15rem;outline-offset:6px}
+.opciones{display:grid;gap:.6rem}
+.opcion{min-height:3.5rem;padding:.8rem 1.1rem;border:2px solid #0C2A33;border-radius:14px;background:transparent;text-align:left;font-weight:700;line-height:1.3;transition:transform .18s var(--suave)}
+.opcion[aria-pressed="true"]{background:#0C2A33;color:#FFC61A}
+@media(hover:hover){.opcion:hover{background:#0C2A33;color:#FFC61A;transform:translateX(6px)}}
+.resultado{display:grid;gap:1.25rem;background:#F9FBFB;border-radius:24px;padding:1.25rem;margin-top:1rem}
+.resultado .r-dib{height:200px;border-radius:16px;padding:1rem;background:color-mix(in srgb,var(--c) 26%,#D9E4E7)}
+.resultado h3{margin:.1rem 0 .6rem}
+.resultado ul{display:grid;gap:.35rem;margin-bottom:1.1rem}
+.resultado li{padding-left:1.4rem;position:relative}
+.resultado li::before{content:"";position:absolute;left:0;top:.45em;width:.7rem;height:.35rem;border:solid #0E5F72;border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.resultado li.ojo::before{border:0;width:.6rem;height:.6rem;border-radius:50%;background:#B97F00;transform:none}
+.test .boton-cinta{background:#0C2A33;color:#FFC61A}
+@media(min-width:800px){.test-grid{grid-template-columns:.8fr 1.2fr;gap:4rem}.resultado{grid-template-columns:200px 1fr;padding:1.5rem}.resultado .r-dib{height:100%;max-height:260px}}
+
+/* ---------- Comparador ---------- */
+.duelo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem clamp(.75rem,4vw,3rem)}
+.duelo label{font-weight:700;display:block;margin-bottom:.4rem}
+.duelo select{padding-left:.75rem;font-size:1rem;background-color:var(--sup);text-overflow:ellipsis}
+.d-dib{height:clamp(140px,34vw,230px);margin-top:1rem}
+.filas{margin-top:1.25rem;border-top:2px solid var(--tinta)}
+.fila{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.3rem clamp(.75rem,4vw,3rem);padding:.95rem 0;border-bottom:1px solid var(--linea)}
+.fila h3{grid-column:1/-1;font:650 .98rem/1.3 var(--texto);color:var(--tinta2);letter-spacing:0}
+.valor{font-weight:750;font-size:1.1rem;line-height:1.35}
+.fila.texto .valor{font-size:1rem;font-weight:600}
+.riel{height:12px;margin-top:.45rem;border-radius:6px;background:var(--sup2);overflow:hidden}
+.riel div{height:100%;border-radius:6px;transform-origin:0 50%;transform:scaleX(0);transition:transform .8s var(--suave)}
+.riel .a{background:var(--marca)}.riel .b{background:var(--cinta);box-shadow:inset 0 0 0 1.5px #8A6300}
+.visto .riel div{transform:scaleX(var(--v))}
+.frase{margin-top:1.25rem;font-size:1.1rem;font-weight:600}
+.duelo-acc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem clamp(.75rem,4vw,3rem);margin:1.25rem 0 1rem}
+
+/* ---------- Línea de tiempo ---------- */
+.tiempo{background:var(--sup)}
+.tiempo-grid{display:grid;gap:1rem 4rem}
+.linea-t{position:relative;padding-left:4.25rem;display:grid;gap:2.75rem;padding-block:.5rem 1rem}
+.linea-t::before,.linea-t .avance{content:"";position:absolute;left:.6rem;top:0;bottom:0;width:1.55rem;background:var(--sup2)}
+.linea-t .avance{background:var(--cinta);transform-origin:50% 0;transform:scaleY(var(--p,0))}
+.linea-t li{position:relative;display:grid;gap:.4rem}
+.linea-t li>b{position:absolute;left:-4.25rem;top:-.35rem;width:2.75rem;height:2.75rem;display:grid;place-items:center;border-radius:13px;background:var(--sup);border:2px solid var(--borde);font:900 1.15rem/1 var(--titulo);transition:transform .4s var(--suave)}
+.linea-t li.hecho>b{background:var(--tinta);border-color:var(--tinta);color:var(--sup);transform:rotate(-6deg) scale(1.08)}
+.linea-t h3{font-size:1.4rem}
+.linea-t p{color:var(--tinta2)}
+@media(min-width:900px){.tiempo-grid{grid-template-columns:.85fr 1.15fr}.tiempo-grid .intro{position:sticky;top:calc(var(--cabecera) + 2.5rem);align-self:start}.linea-t{gap:4.5rem}}
+
+/* ---------- Confianza ---------- */
+.confianza-grid{display:grid;gap:2.5rem 4rem}
+.control{display:grid;gap:0;margin:1rem 0 1.25rem}
+.control label{display:grid;grid-template-columns:auto 1fr;gap:.9rem;padding:.95rem 0;border-bottom:1px solid var(--linea);cursor:pointer}
+.control input{width:1.5rem;height:1.5rem;accent-color:var(--marca);margin:.1rem 0 0}
+.control b{display:block}
+.control span span{color:var(--tinta2)}
+.papel{display:grid;gap:1.75rem;align-content:start}
+.garantia{background:var(--tinta);color:var(--fondo);border-radius:6px 28px 28px 6px;padding:1.5rem;display:grid;gap:.6rem}
+.garantia strong{font:900 clamp(2.4rem,9vw,3.6rem)/1 var(--titulo);font-stretch:115%}
+.pagos{display:grid;gap:.6rem}
+.pagos li{display:flex;align-items:center;gap:.75rem;font-weight:700;font-size:1.1rem}
+.pagos li::before{content:"";width:1.6rem;height:.8rem;background:var(--cinta);border:1.5px solid var(--sobre-cinta);border-radius:2px}
+@media(min-width:900px){.confianza-grid{grid-template-columns:1.25fr .75fr}}
+
+/* ---------- Preguntas ---------- */
+.preguntas{max-width:820px}
+.pregunta{border-bottom:1px solid var(--linea)}
+.pregunta h3{font:inherit;letter-spacing:0}
+.pregunta button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 0;min-height:3.5rem;background:none;border:0;text-align:left;font-weight:700;font-size:1.12rem;line-height:1.35}
+.pregunta svg{width:1.2rem;height:1.2rem;flex:none;transition:transform .35s var(--suave)}
+.pregunta button[aria-expanded="true"] svg{transform:rotate(45deg)}
+.resp{display:grid;grid-template-rows:0fr;visibility:hidden;opacity:0;transition:grid-template-rows .35s var(--suave),opacity .3s,visibility .35s}
+.resp.abierta{grid-template-rows:1fr;visibility:visible;opacity:1}
+.resp>div{overflow:hidden}
+.resp p{padding-bottom:1.25rem;color:var(--tinta2)}
+
+/* ---------- Cierre ---------- */
+.cierre{background:var(--sup)}
+.cierre-grid{display:grid;gap:2rem 4rem;align-items:start}
+.remito{background:#F9FBFB;color:#0C2A33;border:2px solid #0C2A33;border-radius:10px;overflow:hidden;--tinta2:#425C65;--linea:#B9C9CE}
+.remito header{background:#FFC61A;padding:.85rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;font:800 1.05rem/1.2 var(--titulo);border-bottom:2px solid #0C2A33}
+.remito ul,.remito .vacio{padding:0 1.1rem}
+.remito .vacio{padding-block:1.4rem}
+.remito li{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px dashed #6F8890}
+.remito li small{display:block;color:var(--tinta2);font-size:.92rem}
+.remito li>span:last-child{text-align:right;font-weight:700;flex:none;max-width:42%}
+.remito .total{border-top:0}
+.contacto{display:grid;gap:.9rem;justify-items:start}
+.contacto .boton{width:100%;max-width:26rem}
+@media(min-width:900px){.cierre-grid{grid-template-columns:1fr 1fr}}
+footer{padding-block:2rem 2.5rem;font-size:.95rem;color:var(--tinta2);border-top:1px solid var(--linea)}
+footer .caja{display:grid;gap:.5rem}
+footer p{max-width:75ch}
+
+/* ---------- Panel "Mi pedido" ---------- */
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1rem 1.1rem;font-weight:650;border-top:1px solid var(--linea)}
+.total strong{font:900 1.25rem/1.2 var(--titulo);text-align:right;font-variant-numeric:tabular-nums}
+dialog{position:fixed;inset:0 0 0 auto;margin:0;width:min(27rem,100%);height:100dvh;max-height:none;max-width:none;border:0;padding:0;background:var(--sup);color:var(--tinta);transform:translateX(102%);transition:transform .38s var(--suave)}
+dialog[open]{display:flex;flex-direction:column}
+dialog.abierto{transform:none}
+dialog::backdrop{background:rgba(4,20,26,.6);opacity:0;transition:opacity .3s}
+dialog.abierto::backdrop{opacity:1}
+.p-cab{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.1rem;background:var(--cinta);color:var(--sobre-cinta)}
+.p-cab h2{font-size:1.4rem}
+.p-cab .icono{background:transparent}
+.p-cab :focus-visible{outline-color:var(--sobre-cinta)}
+.p-lista{flex:1;overflow-y:auto;padding:0 1.1rem;overscroll-behavior:contain}
+.p-item{display:grid;grid-template-columns:64px 1fr;gap:.35rem .9rem;padding:1.1rem 0;border-bottom:1px solid var(--linea)}
+.p-mini{width:64px;height:72px;border-radius:12px;padding:.45rem;background:color-mix(in srgb,var(--c) 26%,var(--sup2));grid-row:span 2}
+.p-item h3{font-size:1.05rem}
+.p-item p{font-size:.95rem;color:var(--tinta2);line-height:1.4}
+.p-pie{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.cant{display:flex;align-items:center;border:1.5px solid var(--borde);border-radius:10px}
+.cant button{width:2.75rem;height:2.6rem;border:0;background:none;font-weight:800;font-size:1.2rem}
+.cant button:disabled{opacity:.35;cursor:default}
+.cant output{min-width:1.5rem;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.p-pie .enlace{padding:.4rem .5rem;font-size:.95rem}
+.p-pie strong{margin-left:auto;font-size:.98rem}
+.p-fin{border-top:2px solid var(--tinta);padding-bottom:max(1rem,env(safe-area-inset-bottom))}
+.p-fin .total{border:0;padding-bottom:.5rem}
+.p-fin .boton{margin:0 1.1rem;width:calc(100% - 2.2rem)}
+.p-fin .nota{padding:.7rem 1.1rem 0}
+.vacio-p{padding:2rem 0;display:grid;gap:1rem;justify-items:start}
+.aviso{background:var(--sup2);border-left:5px solid var(--error);padding:.75rem 1rem;font-size:.95rem;margin:1rem 1.1rem 0}
+/* Aviso flotante */
+.tostada{position:fixed;left:50%;bottom:max(1rem,env(safe-area-inset-bottom));z-index:40;width:max-content;max-width:calc(100% - 2rem);display:flex;align-items:center;gap:1rem;padding:.6rem .6rem .6rem 1.1rem;border-radius:14px;background:var(--tinta);color:var(--fondo);font-weight:650;line-height:1.3;transform:translate(-50%,160%);opacity:0;visibility:hidden;transition:transform .4s var(--suave),opacity .3s,visibility .4s}
+.tostada.ver{transform:translate(-50%,0);opacity:1;visibility:visible}
+.tostada button{min-height:2.75rem;padding:.4rem .9rem;border:0;border-radius:9px;background:var(--cinta);color:var(--sobre-cinta);font-weight:750;white-space:nowrap}
+.confeti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+
+/* ---------- Cambio de tema ---------- */
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+.tema-suave,.tema-suave *{transition:background-color .45s,color .45s,border-color .45s!important}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<!-- Recursos compartidos por las ilustraciones -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <linearGradient id="luz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".16"/></linearGradient>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 20l1.3-4A8.5 8.5 0 1 1 8.4 19z"/><path fill="currentColor" d="M8.6 8.2c.5-.8 1.3-.6 1.6.1l.5 1.2-.7 1c.6 1.300 1.700 2.300 3 2.900l.9-.8 1.300.6c.7.300.8 1.100.1 1.600-2.700 1.700-8.200-3.700-6.700-6.600z"/></symbol>
+</defs></svg>
+
+<header class="cabecera">
+  <div class="caja">
+    <a class="logo" href="#inicio" aria-label="Pz Electronics, ir al inicio"><b>Pz</b><i>Electronics</i></a>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#test">Test</a>
+      <a href="#comparador">Comparar</a>
+      <a href="#encargo">Cómo funciona</a>
+      <a href="#confianza">Garantía</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <button class="icono" id="btn-tema" type="button" aria-label="Modo oscuro" aria-pressed="false">
+      <svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></svg>
+      <svg class="luna" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.500 14.500A9 9 0 0 1 9.500 3.500a9 9 0 1 0 11 11z"/></svg>
+    </button>
+    <button class="btn-pedido" type="button" data-abrir-pedido>Mi pedido <span id="contador">0</span></button>
+    <button class="icono btn-menu" id="btn-menu" type="button" aria-label="Menú" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- 1. PORTADA -->
+<section class="portada" id="inicio" aria-labelledby="titulo">
+  <div class="caja">
+    <div class="portada-texto">
+      <h1 id="titulo" aria-label="El iPhone que querés, te lo conseguimos.">El iPhone que querés, te lo conseguimos.</h1>
+      <p>Sellados de todos los modelos y usados desde el iPhone 11. Armás el pedido acá, lo mandás por WhatsApp y puede estar listo en el día o en la misma semana.</p>
+      <div class="acciones">
+        <a class="boton boton-cinta" href="#configurador">Armá tu pedido</a>
+        <a class="boton boton-linea" href="#test">Ayudame a elegir</a>
+      </div>
+    </div>
+    <div class="escena" id="escena">
+      <div class="rollo" aria-hidden="true"><div><span>Pz Electronics</span><span>Por encargo</span><span>Córdoba</span><span>Pz Electronics</span><span>Por encargo</span><span>Córdoba</span><span>Pz Electronics</span><span>Por encargo</span><span>Córdoba</span></div></div>
+      <button class="tel" id="tel" type="button" aria-label="Dar vuelta el teléfono"></button>
+      <p class="pista" aria-hidden="true"><span class="mouse">Mové el mouse, o hacé clic para darlo vuelta</span><span class="tactil">Deslizá para girarlo</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. CATÁLOGO -->
+<section class="seccion" id="catalogo" aria-labelledby="t-catalogo">
+  <div class="caja">
+    <div class="intro"><h2 id="t-catalogo">Catálogo</h2><p data-conf="notaStock"></p></div>
+    <div class="filtros">
+      <div class="fila-chips" id="f-categoria" role="group" aria-label="Filtrar por categoría"></div>
+      <div class="fila-chips condiciones" id="f-condicion" role="group" aria-label="Filtrar por condición"></div>
+    </div>
+    <p class="oculto" id="cuenta" role="status"></p>
+    <ul class="grilla" id="grilla"></ul>
+    <div class="mas"><button class="boton boton-linea" id="btn-mas" type="button"></button></div>
+  </div>
+</section>
+
+<!-- 3. CONFIGURADOR -->
+<section class="seccion config" id="configurador" aria-labelledby="t-config">
+  <div class="caja">
+    <div class="intro"><h2 id="t-config" tabindex="-1">Armá tu pedido</h2><p>Elegí el equipo como lo querés. Podés sumar todos los productos que necesites.</p></div>
+    <div class="config-grid">
+      <div class="mesa" id="mesa">
+        <div class="mesa-dib"><div id="mesa-dib"></div></div>
+        <div class="etiqueta">
+          <p><strong id="c-nombre"></strong><span id="c-detalle"></span></p>
+          <div class="precio"><span id="c-precio"></span><small id="c-extra" hidden></small></div>
+        </div>
+      </div>
+      <form class="pasos" id="form-config">
+        <div><label class="rotulo" for="c-modelo">Modelo</label><select id="c-modelo"></select></div>
+        <fieldset><legend>Color: <output id="c-color-txt"></output></legend><div class="muestras" id="c-colores"></div></fieldset>
+        <fieldset id="fs-cap"><legend id="c-cap-tit">Capacidad</legend><div class="pildoras" id="c-caps"></div></fieldset>
+        <fieldset id="fs-extras"><legend>¿Sumás un accesorio?</legend><div class="extras" id="c-extras"></div></fieldset>
+        <button class="boton boton-cinta" type="submit">Agregar a mi pedido</button>
+        <p class="nota">Agregarlo no te compromete a nada. Confirmamos stock y precio por WhatsApp antes de la seña. No hacemos envíos: el retiro es en persona.</p>
+      </form>
+    </div>
+    <p class="oculto" id="c-vivo" role="status"></p>
+  </div>
+</section>
+
+<!-- 4. TEST -->
+<section class="seccion test" id="test" aria-labelledby="t-test">
+  <div class="caja test-grid">
+    <div class="intro"><h2 id="t-test">¿Cuál es para vos?</h2><p>Cuatro preguntas y te decimos qué iPhone del catálogo se acerca más a lo que buscás.</p></div>
+    <div class="test-panel">
+      <div class="barra" id="t-barra" role="progressbar" aria-label="Avance del test" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0"><div></div></div>
+      <div id="t-cuerpo"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. COMPARADOR -->
+<section class="seccion" id="comparador" aria-labelledby="t-comp">
+  <div class="caja">
+    <div class="intro"><h2 id="t-comp">Compará dos iPhone</h2></div>
+    <div class="duelo">
+      <div><label for="d-a">Primer modelo</label><select id="d-a"></select><div class="d-dib" id="d-dib-a"></div></div>
+      <div><label for="d-b">Segundo modelo</label><select id="d-b"></select><div class="d-dib" id="d-dib-b"></div></div>
+    </div>
+    <p class="frase" id="d-frase" role="status"></p>
+    <div class="filas" id="d-filas"></div>
+    <div class="duelo-acc"><button class="boton boton-linea" type="button" id="d-elegir-a"></button><button class="boton boton-linea" type="button" id="d-elegir-b"></button></div>
+    <p class="nota">Datos técnicos publicados por Apple. En un usado, la batería rinde según su desgaste.</p>
+  </div>
+</section>
+
+<!-- 6. CÓMO FUNCIONA -->
+<section class="seccion tiempo" id="encargo" aria-labelledby="t-tiempo">
+  <div class="caja tiempo-grid">
+    <div class="intro"><h2 id="t-tiempo">Cómo funciona el encargo</h2><p>De tu mensaje a tus manos, en cuatro pasos.</p></div>
+    <ol class="linea-t" id="linea"></ol>
+  </div>
+</section>
+
+<!-- 7. CONFIANZA -->
+<section class="seccion" id="confianza" aria-labelledby="t-conf">
+  <div class="caja">
+    <div class="intro"><h2 id="t-conf">Comprobá que es original</h2><p>No hace falta que nos creas. Revisá estos puntos con el equipo en la mano, antes de pagar el saldo.</p></div>
+    <div class="confianza-grid">
+      <div>
+        <div class="control" id="control"></div>
+        <a class="boton boton-linea" href="https://checkcoverage.apple.com/" target="_blank" rel="noopener">Consultar cobertura en Apple<span class="oculto"> (se abre en otra pestaña)</span></a>
+      </div>
+      <div class="papel">
+        <div class="garantia"><h3>Garantía</h3><strong data-conf="garantia"></strong><p data-conf="garantiaDetalle"></p></div>
+        <div><h3 style="margin-bottom:.85rem">Medios de pago</h3><ul class="pagos" id="pagos"></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. PREGUNTAS -->
+<section class="seccion" id="preguntas" aria-labelledby="t-preg" style="padding-top:0;scroll-margin-top:2rem">
+  <div class="caja"><div class="preguntas"><div class="intro"><h2 id="t-preg">Preguntas frecuentes</h2></div><div id="faq"></div></div></div>
+</section>
+
+<!-- 9. CIERRE -->
+<section class="seccion cierre" id="cierre" aria-labelledby="t-cierre">
+  <div class="caja cierre-grid">
+    <div class="remito">
+      <header><span>Mi pedido</span><span id="r-cant"></span></header>
+      <div id="r-cuerpo"></div>
+      <div class="total"><span>Total estimado</span><strong id="r-total"></strong></div>
+    </div>
+    <div class="contacto">
+      <h2 id="t-cierre">¿Lo pedimos?</h2>
+      <p id="cierre-txt"></p>
+      <a class="boton boton-cinta" data-wa target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span></span></a>
+      <button class="boton boton-linea" type="button" data-abrir-pedido>Revisar o cambiar el pedido</button>
+      <p>Instagram: <a id="ig" target="_blank" rel="noopener"></a><br>Retiro en persona: <span data-conf="zona"></span></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="caja">
+  <p><strong data-conf="nombre"></strong>, <span data-conf="zona"></span></p>
+  <p>Vendedor independiente. Apple y iPhone son marcas registradas de Apple Inc.</p>
+  <p>Las ilustraciones son genéricas y los colores, aproximados.</p>
+</div></footer>
+
+<noscript><p style="padding:1rem;text-align:center">Para armar el pedido necesitás JavaScript activado. También podés escribirnos: <a href="https://wa.me/5493513726137">WhatsApp</a>.</p></noscript>
+
+<!-- PANEL MI PEDIDO -->
+<dialog id="panel" aria-labelledby="t-panel">
+  <div class="p-cab"><h2 id="t-panel" tabindex="-1">Mi pedido</h2><button class="icono" type="button" id="cerrar-panel" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+  <p class="aviso" id="aviso-guardado" hidden>Tu navegador no permite guardar el pedido. Funciona igual, pero se borra si cerrás la página.</p>
+  <div class="p-lista" id="p-lista"></div>
+  <div class="p-fin">
+    <div class="total"><span>Total estimado</span><strong id="p-total" aria-live="polite"></strong></div>
+    <a class="boton boton-cinta" data-wa target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span></span></a>
+    <p class="nota">Se abre WhatsApp con el mensaje escrito. Lo revisás y lo mandás vos.</p>
+  </div>
+</dialog>
+<div class="tostada" id="tostada"><span role="status" id="tostada-txt"></span><button type="button" data-abrir-pedido>Ver pedido</button></div>
+
+<script>
+"use strict";
+/* ╔══════════════════════════════════════════════════════════════════════╗
+   ║  CONFIGURACIÓN: esta es la única parte que necesitás editar.         ║
+   ╚══════════════════════════════════════════════════════════════════════╝
+
+   REGLAS RÁPIDAS
+   · El texto va entre comillas "así". Los números van sin comillas ni puntos: 1200
+   · Cada renglón termina con coma. No borres llaves { } ni corchetes [ ].
+   · Todo lo que diga [COMPLETAR ...] se ve resaltado en la página hasta que lo cambies.
+
+   PRECIOS
+   · null significa "sin precio cargado". Cambialo por el número.
+       antes:    precios: { "256 GB": null, "512 GB": null }
+       después:  precios: { "256 GB": 1000, "512 GB": 1200 }     (números de ejemplo)
+   · Los que tienen un solo precio usan:  precio: null
+
+   FOTOS
+   · Creá una carpeta "fotos" al lado de este archivo y poné ahí tus imágenes.
+   · foto: "fotos/iphone-17.jpg"  reemplaza el dibujo de ese producto.
+   · Si querés una foto por color, agregá este renglón en el producto:
+       fotos: { "Negro": "fotos/17-negro.jpg", "Blanco": "fotos/17-blanco.jpg" },
+
+   PRODUCTOS
+   · Para sacar uno, borrá desde su { hasta su },
+   · Para sumar uno, copiá uno parecido y cambiale el id (no puede repetirse).
+   · categoria: "iphone", "mac", "ipad", "watch", "airpods" o "accesorios"
+   · condicion: "Sellado" o "Usado"
+   · colores: nombre y código de color para el dibujo (aproximado).
+   · dibujo: forma de la ilustración. Copiá la de un producto parecido.
+   · nivel (solo iPhone): 1 accesible, 2 intermedio, 3 tope. Lo usa el test para
+     la pregunta de presupuesto. Ajustalo según tus precios.
+   · datos (solo iPhone): ficha de Apple. La usan el comparador y el test.           */
+
+const CONFIG = {
+
+  negocio: {
+    nombre: "Pz Electronics",
+    whatsapp: "5493513726137",          // 54 + 9 + característica + número, sin espacios
+    instagram: "pz_electronics",        // sin la @
+    zona: "Córdoba, Argentina",
+    demora: "Puede ser en el día o en la misma semana.",
+    senaPlazo: "15 días",
+    sena: "10 dólares (USD)",
+    pagos: ["Efectivo", "Transferencia", "Dólares (USD)"],
+    garantia: "30 días",
+    garantiaDetalle: "Cubre fallas del sistema o de las piezas. No cubre el desgaste natural ni los daños por descuido o mal uso.",
+    entrega: "No hacemos envíos. Retirás en persona, en un punto de retiro o en un lugar que acordemos.",
+    notaStock: "Sellados y usados, por encargo. El stock y los colores de los usados cambian seguido: te los confirmamos por WhatsApp antes de que señes."
+  },
+
+  moneda: "USD",                         // "USD" para dólares o "ARS" para pesos
+  textoSinPrecio: "Consultar",  // lo que se lee cuando un producto no tiene precio cargado
+
+  categorias: { iphone: "iPhone", mac: "Mac", ipad: "iPad", watch: "Watch", airpods: "AirPods", accesorios: "Accesorios" },
+
+  // Accesorios que ofrece el configurador. "para" = categorías donde aparece. "excepto" = productos donde no.
+  sugeridos: [
+    { id: "cargador-usbc",    para: ["iphone", "ipad"], excepto: [] },
+    { id: "cargador-magsafe", para: ["iphone"], excepto: ["iphone-11", "iphone-duo"] },
+    { id: "airpods-5",        para: ["iphone", "ipad", "mac", "watch"], excepto: [] },
+    { id: "airpods-pro-3",    para: ["iphone", "ipad", "mac", "watch"], excepto: [] }
+  ],
+
+  productos: [
+
+    // ───────────── iPhone sellados ─────────────
+    { id: "iphone-18-pro-max", nombre: "iPhone 18 Pro Max", categoria: "iphone", condicion: "Sellado", foto: "",
+      colores: [["Glaciar", "#B9CDD8"], ["Borgoña", "#6B2436"], ["Plateado", "#E3E5E6"], ["Negro", "#2A2C2E"]],
+      precios: { "256 GB": null, "512 GB": null, "1 TB": null, "2 TB": null },
+      dibujo: "barra3", nivel: 3,
+      datos: { pantalla: 6.9, video: 45, peso: 249, camara: 48, lentes: 3, zoom: 8, chip: "A20 Pro", conector: "USB-C" } },
+
+    { id: "iphone-18-pro", nombre: "iPhone 18 Pro", categoria: "iphone", condicion: "Sellado", foto: "",
+      colores: [["Borgoña", "#6B2436"], ["Glaciar", "#B9CDD8"], ["Plateado", "#E3E5E6"], ["Negro", "#2A2C2E"]],
+      precios: { "256 GB": null, "512 GB": null, "1 TB": null, "2 TB": null },
+      dibujo: "barra3", nivel: 3,
+      datos: { pantalla: 6.3, video: 36, peso: 211, camara: 48, lentes: 3, zoom: 8, chip: "A20 Pro", conector: "USB-C" } },
+
+    { id: "iphone-17", nombre: "iPhone 17", categoria: "iphone", condicion: "Sellado", foto: "",
+      colores: [["Lavanda", "#CFC2E2"], ["Salvia", "#A9B79A"], ["Azul neblina", "#9FB6CE"], ["Blanco", "#F2F3F1"], ["Negro", "#2B2D30"]],
+      precios: { "256 GB": null, "512 GB": null },
+      dibujo: "pildora2", nivel: 2,
+      datos: { pantalla: 6.3, video: 30, peso: 177, camara: 48, lentes: 2, zoom: 2, chip: "A19", conector: "USB-C" } },
+
+    { id: "iphone-air", nombre: "iPhone Air", categoria: "iphone", condicion: "Sellado", foto: "",
+      colores: [["Azul cielo", "#C3DAE8"], ["Dorado claro", "#EBDDBE"], ["Blanco nube", "#F4F5F4"], ["Negro espacial", "#1F2123"]],
+      precios: { "256 GB": null, "512 GB": null, "1 TB": null },
+      dibujo: "barra1", nivel: 3,
+      datos: { pantalla: 6.5, video: 27, peso: 165, camara: 48, lentes: 1, zoom: 2, chip: "A19 Pro", conector: "USB-C" } },
+
+    { id: "iphone-duo", nombre: "iPhone Duo", categoria: "iphone", condicion: "Sellado", foto: "",
+      colores: [["Cielo nocturno", "#26324A"], ["Blanco estelar", "#EFEDE6"]],
+      precios: { "256 GB": null, "512 GB": null, "1 TB": null, "2 TB": null },
+      dibujo: "plegable", nivel: 3,
+      datos: { pantalla: 7.6, video: 31, peso: 254, camara: 48, lentes: 2, zoom: 2, chip: "A20 Pro", conector: "USB-C" } },
+
+    { id: "iphone-17e", nombre: "iPhone 17e", categoria: "iphone", condicion: "Sellado", foto: "",
+      colores: [["Rosa suave", "#EFD3D3"], ["Blanco", "#F2F3F1"], ["Negro", "#2B2D30"]],
+      precios: { "256 GB": null, "512 GB": null },
+      dibujo: "uno", nivel: 2,
+      datos: { pantalla: 6.1, video: 26, peso: 169, camara: 48, lentes: 1, zoom: 2, chip: "A19", conector: "USB-C" } },
+
+    { id: "iphone-16", nombre: "iPhone 16", categoria: "iphone", condicion: "Sellado", foto: "",
+      colores: [["Ultramarino", "#8594E0"], ["Verde azulado", "#A3CCC7"], ["Rosa", "#F0B3D3"], ["Blanco", "#F4F5F4"], ["Negro", "#33363A"]],
+      precios: { "128 GB": null },
+      dibujo: "pildora2", nivel: 2,
+      datos: { pantalla: 6.1, video: 22, peso: 170, camara: 48, lentes: 2, zoom: 2, chip: "A18", conector: "USB-C" } },
+
+    // ───────────── iPhone usados (sujetos a stock) ─────────────
+    { id: "iphone-16-pro-max-u", nombre: "iPhone 16 Pro Max", categoria: "iphone", condicion: "Usado", foto: "",
+      colores: [["Titanio desierto", "#C6AB94"], ["Titanio natural", "#B8B2A7"], ["Titanio blanco", "#ECEBE7"], ["Titanio negro", "#3A3A3C"]],
+      precios: { "256 GB": null, "512 GB": null, "1 TB": null },
+      dibujo: "cuadro3", nivel: 3,
+      datos: { pantalla: 6.9, video: 33, peso: 227, camara: 48, lentes: 3, zoom: 5, chip: "A18 Pro", conector: "USB-C" } },
+
+    { id: "iphone-16-pro-u", nombre: "iPhone 16 Pro", categoria: "iphone", condicion: "Usado", foto: "",
+      colores: [["Titanio natural", "#B8B2A7"], ["Titanio desierto", "#C6AB94"], ["Titanio blanco", "#ECEBE7"], ["Titanio negro", "#3A3A3C"]],
+      precios: { "128 GB": null, "256 GB": null, "512 GB": null, "1 TB": null },
+      dibujo: "cuadro3", nivel: 3,
+      datos: { pantalla: 6.3, video: 27, peso: 199, camara: 48, lentes: 3, zoom: 5, chip: "A18 Pro", conector: "USB-C" } },
+
+    { id: "iphone-16-u", nombre: "iPhone 16", categoria: "iphone", condicion: "Usado", foto: "",
+      colores: [["Verde azulado", "#A3CCC7"], ["Ultramarino", "#8594E0"], ["Rosa", "#F0B3D3"], ["Blanco", "#F4F5F4"], ["Negro", "#33363A"]],
+      precios: { "128 GB": null, "256 GB": null, "512 GB": null },
+      dibujo: "pildora2", nivel: 2,
+      datos: { pantalla: 6.1, video: 22, peso: 170, camara: 48, lentes: 2, zoom: 2, chip: "A18", conector: "USB-C" } },
+
+    { id: "iphone-15-pro-max-u", nombre: "iPhone 15 Pro Max", categoria: "iphone", condicion: "Usado", foto: "",
+      colores: [["Titanio azul", "#46505F"], ["Titanio natural", "#A9A49B"], ["Titanio blanco", "#ECEBE7"], ["Titanio negro", "#38383A"]],
+      precios: { "256 GB": null, "512 GB": null, "1 TB": null },
+      dibujo: "cuadro3", nivel: 2,
+      datos: { pantalla: 6.7, video: 29, peso: 221, camara: 48, lentes: 3, zoom: 5, chip: "A17 Pro", conector: "USB-C" } },
+
+    { id: "iphone-15-pro-u", nombre: "iPhone 15 Pro", categoria: "iphone", condicion: "Usado", foto: "",
+      colores: [["Titanio natural", "#A9A49B"], ["Titanio azul", "#46505F"], ["Titanio blanco", "#ECEBE7"], ["Titanio negro", "#38383A"]],
+      precios: { "128 GB": null, "256 GB": null, "512 GB": null, "1 TB": null },
+      dibujo: "cuadro3", nivel: 2,
+      datos: { pantalla: 6.1, video: 23, peso: 187, camara: 48, lentes: 3, zoom: 3, chip: "A17 Pro", conector: "USB-C" } },
+
+    { id: "iphone-15-u", nombre: "iPhone 15", categoria: "iphone", condicion: "Usado", foto: "",
+      colores: [["Rosa", "#F2D4D6"], ["Amarillo", "#F1E8C2"], ["Verde", "#CFDCC8"], ["Azul", "#CFDAE1"], ["Negro", "#37393C"]],
+      precios: { "128 GB": null, "256 GB": null, "512 GB": null },
+      dibujo: "cuadro2", nivel: 2,
+      datos: { pantalla: 6.1, video: 20, peso: 171, camara: 48, lentes: 2, zoom: 2, chip: "A16 Bionic", conector: "USB-C" } },
+
+    { id: "iphone-14-pro-u", nombre: "iPhone 14 Pro", categoria: "iphone", condicion: "Usado", foto: "",
+      colores: [["Morado oscuro", "#574F63"], ["Dorado", "#F0DFC5"], ["Plateado", "#EDEEEC"], ["Negro espacial", "#333437"]],
+      precios: { "128 GB": null, "256 GB": null, "512 GB": null, "1 TB": null },
+      dibujo: "cuadro3", nivel: 2,
+      datos: { pantalla: 6.1, video: 23, peso: 206, camara: 48, lentes: 3, zoom: 3, chip: "A16 Bionic", conector: "Lightning" } },
+
+    { id: "iphone-14-u", nombre: "iPhone 14", categoria: "iphone", condicion: "Usado", foto: "",
+      colores: [["Azul", "#A7BBD0"], ["Morado", "#E2D9EC"], ["Amarillo", "#F5E27A"], ["Blanco estelar", "#F4F0E8"], ["Medianoche", "#232A31"], ["(PRODUCT)RED", "#C4121F"]],
+      precios: { "128 GB": null, "256 GB": null, "512 GB": null },
+      dibujo: "cuadro2", nivel: 1,
+      datos: { pantalla: 6.1, video: 20, peso: 172, camara: 12, lentes: 2, zoom: 1, chip: "A15 Bionic", conector: "Lightning" } },
+
+    { id: "iphone-13-pro-u", nombre: "iPhone 13 Pro", categoria: "iphone", condicion: "Usado", foto: "",
+      colores: [["Azul sierra", "#A5BDD1"], ["Verde alpino", "#566356"], ["Dorado", "#F3E1C9"], ["Plateado", "#EDEEEC"], ["Grafito", "#55534F"]],
+      precios: { "128 GB": null, "256 GB": null, "512 GB": null, "1 TB": null },
+      dibujo: "cuadro3", nivel: 1,
+      datos: { pantalla: 6.1, video: 22, peso: 204, camara: 12, lentes: 3, zoom: 3, chip: "A15 Bionic", conector: "Lightning" } },
+
+    { id: "iphone-13-u", nombre: "iPhone 13", categoria: "iphone", condicion: "Usado", foto: "",
+      colores: [["Rosa", "#F6DAD5"], ["Azul", "#2C5F80"], ["Verde", "#43523F"], ["Blanco estelar", "#F6F1E9"], ["Medianoche", "#242B33"], ["(PRODUCT)RED", "#BE1522"]],
+      precios: { "128 GB": null, "256 GB": null, "512 GB": null },
+      dibujo: "cuadro2", nivel: 1,
+      datos: { pantalla: 6.1, video: 19, peso: 174, camara: 12, lentes: 2, zoom: 1, chip: "A15 Bionic", conector: "Lightning" } },
+
+    { id: "iphone-12-u", nombre: "iPhone 12", categoria: "iphone", condicion: "Usado", foto: "",
+      colores: [["Verde", "#D3EBD2"], ["Azul", "#1E4C74"], ["Morado", "#B9AEDC"], ["Blanco", "#F5F3EF"], ["Negro", "#25282C"], ["(PRODUCT)RED", "#D32B35"]],
+      precios: { "64 GB": null, "128 GB": null, "256 GB": null },
+      dibujo: "cuadro2v", nivel: 1,
+      datos: { pantalla: 6.1, video: 17, peso: 164, camara: 12, lentes: 2, zoom: 1, chip: "A14 Bionic", conector: "Lightning" } },
+
+    { id: "iphone-11", nombre: "iPhone 11", categoria: "iphone", condicion: "Usado", foto: "",
+      colores: [["Morado", "#D2CDDC"], ["Verde", "#AEE1CD"], ["Amarillo", "#FFE681"], ["Blanco", "#F7F5F0"], ["Negro", "#24272A"], ["(PRODUCT)RED", "#BD0F27"]],
+      precios: { "64 GB": null, "128 GB": null, "256 GB": null },
+      dibujo: "cuadro2v", nivel: 1,
+      datos: { pantalla: 6.1, video: 17, peso: 194, camara: 12, lentes: 2, zoom: 1, chip: "A13 Bionic", conector: "Lightning" } },
+
+    // ───────────── Mac ─────────────
+    { id: "macbook-neo", nombre: "MacBook Neo", categoria: "mac", condicion: "Sellado", foto: "",
+      colores: [["Citrus", "#DDE08A"], ["Rubor", "#EBC9C5"], ["Índigo", "#4A5578"], ["Plateado", "#DFE1E2"]],
+      precios: { "A consultar": null }, dibujo: "notebook" },
+    { id: "macbook-air-13", nombre: "MacBook Air 13\"", categoria: "mac", condicion: "Sellado", foto: "",
+      colores: [["Azul cielo", "#C5D6E0"], ["Blanco estelar", "#E8DFCF"], ["Medianoche", "#2B3440"], ["Plateado", "#DFE1E2"]],
+      precios: { "A consultar": null }, dibujo: "notebook" },
+    { id: "macbook-air-15", nombre: "MacBook Air 15\"", categoria: "mac", condicion: "Sellado", foto: "",
+      colores: [["Medianoche", "#2B3440"], ["Azul cielo", "#C5D6E0"], ["Blanco estelar", "#E8DFCF"], ["Plateado", "#DFE1E2"]],
+      precios: { "A consultar": null }, dibujo: "notebook" },
+    { id: "macbook-pro-14", nombre: "MacBook Pro 14\"", categoria: "mac", condicion: "Sellado", foto: "",
+      colores: [["Negro espacial", "#333538"], ["Plateado", "#DFE1E2"]],
+      precios: { "A consultar": null }, dibujo: "notebook" },
+    { id: "macbook-pro-16", nombre: "MacBook Pro 16\"", categoria: "mac", condicion: "Sellado", foto: "",
+      colores: [["Plateado", "#DFE1E2"], ["Negro espacial", "#333538"]],
+      precios: { "A consultar": null }, dibujo: "notebook" },
+
+    // ───────────── iPad ─────────────
+    { id: "ipad", nombre: "iPad 11\"", categoria: "ipad", condicion: "Sellado", foto: "",
+      colores: [["Azul", "#6E9FD6"], ["Rosa", "#E88BA0"], ["Amarillo", "#F2D658"], ["Plateado", "#E1E3E4"]],
+      precios: { "A consultar": null }, dibujo: "tablet" },
+    { id: "ipad-air", nombre: "iPad Air", categoria: "ipad", condicion: "Sellado", foto: "",
+      colores: [["Morado", "#D3CCE3"], ["Azul", "#B4CBDD"], ["Blanco estelar", "#EBE4D8"], ["Gris espacial", "#6B6E72"]],
+      precios: { "A consultar": null }, dibujo: "tablet" },
+    { id: "ipad-pro", nombre: "iPad Pro", categoria: "ipad", condicion: "Sellado", foto: "",
+      colores: [["Negro espacial", "#333538"], ["Plateado", "#E1E3E4"]],
+      precios: { "A consultar": null }, dibujo: "tablet" },
+    { id: "ipad-mini", nombre: "iPad mini", categoria: "ipad", condicion: "Sellado", foto: "",
+      colores: [["Blanco estelar", "#EBE4D8"], ["Medianoche", "#2B3440"]],
+      precios: { "A consultar": null }, dibujo: "tablet" },
+
+    // ───────────── Apple Watch ───────────── (etiqueta cambia la palabra "Capacidad")
+    { id: "watch-12", nombre: "Apple Watch Series 12", categoria: "watch", condicion: "Sellado", foto: "", etiqueta: "Tamaño",
+      colores: [["Azul noche", "#34435E"], ["Oro claro", "#E6D3B1"], ["Oro radiante", "#D9B36C"], ["Bronce oscuro", "#5F4A3C"], ["Blanco perla", "#EFEDE8"], ["Natural", "#BDB6AA"], ["Gris espacial", "#606367"], ["Negro", "#26282A"]],
+      precios: { "A consultar": null }, dibujo: "reloj" },
+    { id: "watch-ultra-4", nombre: "Apple Watch Ultra 4", categoria: "watch", condicion: "Sellado", foto: "",
+      colores: [["Natural", "#BDB6AA"], ["Negro", "#26282A"]],
+      precio: null, dibujo: "reloj" },
+    { id: "watch-se-3", nombre: "Apple Watch SE 3", categoria: "watch", condicion: "Sellado", foto: "", etiqueta: "Tamaño",
+      colores: [["Medianoche", "#2B3440"], ["Blanco estelar", "#EBE4D8"]],
+      precios: { "A consultar": null }, dibujo: "reloj" },
+
+    // ───────────── AirPods ─────────────
+    { id: "airpods-pro-3", nombre: "AirPods Pro 3", categoria: "airpods", condicion: "Sellado", foto: "",
+      colores: [["Blanco", "#F4F6F6"]], precio: null, dibujo: "auricular" },
+    { id: "airpods-5", nombre: "AirPods 5", categoria: "airpods", condicion: "Sellado", foto: "",
+      colores: [["Blanco", "#F4F6F6"]], precio: null, dibujo: "auricular" },
+    { id: "airpods-max-2", nombre: "AirPods Max 2", categoria: "airpods", condicion: "Sellado", foto: "",
+      colores: [["A consultar", "#8FA9B8"]], precio: null, dibujo: "vincha" },
+
+    // ───────────── Accesorios ─────────────
+    { id: "cargador-usbc", nombre: "Cargador USB-C", categoria: "accesorios", condicion: "Sellado", foto: "",
+      colores: [["Blanco", "#F4F6F6"]], precio: null, dibujo: "cargador" },
+    { id: "cargador-magsafe", nombre: "Cargador MagSafe", categoria: "accesorios", condicion: "Sellado", foto: "",
+      colores: [["Blanco", "#F4F6F6"]], precio: null, dibujo: "magsafe" }
+  ],
+
+  // {sena}, {senaPlazo}, {demora}, {garantia}, {garantiaDetalle}, {pagos}, {zona} y {entrega} se completan solos con los datos de arriba.
+  pasos: [
+    { titulo: "Elegís", texto: "Armás el pedido en esta página y nos lo mandás por WhatsApp. Te confirmamos stock, color y precio final." },
+    { titulo: "Señás",  texto: "Reservás el equipo con una seña simbólica, desde {sena}. Dura {senaPlazo}: si en ese plazo no pagás el saldo, la seña no se devuelve." },
+    { titulo: "Lo pedimos", texto: "Encargamos exactamente lo que elegiste. {demora}" },
+    { titulo: "Lo retirás", texto: "En un punto de retiro o donde acordemos. Lo revisás, comprobás que es original y pagás el saldo. Desde ese día corren los {garantia} de garantía." }
+  ],
+
+  // Lista para revisar el equipo al recibirlo
+  control: [
+    { titulo: "Buscá el número de serie", texto: "Está en Ajustes, General, Información. En un equipo sellado también figura en la caja: los dos tienen que coincidir." },
+    { titulo: "Consultá la cobertura en Apple", texto: "Entrá a checkcoverage.apple.com, escribí el número de serie y fijate que el modelo que aparece sea el que tenés en la mano." },
+    { titulo: "Marcá *#06#", texto: "Aparece el IMEI. Compará que sea el mismo que figura en Ajustes y, si es sellado, en la caja." },
+    { titulo: "Si es usado, mirá la batería y las piezas", texto: "En Ajustes, Batería ves su estado. En General, Información, algunos modelos muestran si se cambió alguna pieza." },
+    { titulo: "Si es usado, confirmá que no tenga cuenta anterior", texto: "Tiene que dejarte entrar con tu propia cuenta de Apple, sin pedir la de otra persona." }
+  ],
+
+  preguntas: [
+    { p: "¿Cuánto tarda el encargo?", r: "{demora} Te decimos el plazo exacto de tu modelo cuando confirmamos el stock." },
+    { p: "¿Los equipos son nuevos o usados?", r: "Las dos opciones. Sellados tenemos todos los modelos por encargo, y usados desde el iPhone 11 según el stock del momento. Cada producto del catálogo indica su condición." },
+    { p: "¿Cuánto tengo que señar?", r: "La seña es simbólica, desde {sena}, y dura {senaPlazo}. Si en ese plazo no pagás el saldo, la seña no se devuelve." },
+    { p: "¿Cómo puedo pagar?", r: "Aceptamos {pagos}." },
+    { p: "¿Qué garantía tienen?", r: "{garantia} de garantía con nosotros. {garantiaDetalle}" },
+    { p: "¿Hacen envíos?", r: "{entrega} Estamos en {zona}." },
+    { p: "Busco un modelo que no está en la lista, ¿lo consiguen?", r: "Escribinos por WhatsApp con el modelo, el color y la capacidad, y te decimos si lo podemos conseguir." },
+    { p: "¿Son una tienda oficial de Apple?", r: "No. Somos un vendedor independiente de productos originales. Podés comprobar cada equipo con su número de serie en la web de Apple." }
+  ]
+};
+
+/* ════════════════ FIN DE LA CONFIGURACIÓN ════════════════
+   De acá para abajo está el funcionamiento de la página.      */
+
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const N = CONFIG.negocio, PRODUCTOS = CONFIG.productos;
+const porId = id => PRODUCTOS.find(p => p.id === id);
+const mqCalma = matchMedia("(prefers-reduced-motion: reduce)");
+const calma = () => mqCalma.matches;
+const limitar = (v, a, b) => Math.min(b, Math.max(a, v));
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const marcar = s => esc(s).replace(/\[COMPLETAR[^\]]*\]/g, m => `<span class="falta">${m}</span>`);
+const falta = s => /\[COMPLETAR|^A consultar$/i.test(s);
+const enLista = a => a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " y " + a[a.length - 1];
+const minus = s => s.charAt(0).toLowerCase() + s.slice(1);
+const rellenar = s => s.replace(/\{(\w+)\}/g, (m, k) => k === "pagos" ? enLista(N.pagos.map(minus)) : N[k] ?? m);
+
+/* ---------- Guardado seguro ---------- */
+const guardado = {
+  ok: true,
+  leer(k) { try { return localStorage.getItem(k); } catch (e) { this.ok = false; return null; } },
+  escribir(k, v) { try { localStorage.setItem(k, v); this.ok = true; } catch (e) { this.ok = false; } }
+};
+
+/* ---------- Precios ---------- */
+const formato = new Intl.NumberFormat("es-AR", { maximumFractionDigits: 0 });
+const dinero = n => (CONFIG.moneda === "USD" ? "US$ " : "$ ") + formato.format(n);
+function aNumero(v) {
+  if (typeof v === "string") v = v.replace(/\D/g, "");
+  if (v === null || v === undefined || v === "") return null;
+  const n = Number(v);
+  return Number.isFinite(n) && n > 0 ? n : null;
+}
+const capacidades = p => p.precios ? Object.keys(p.precios) : [];
+const precioDe = (p, cap) => aNumero(p.precios ? p.precios[cap] : p.precio);
+function precioDesde(p) {
+  if (!p.precios) return { n: precioDe(p), desde: false };
+  const v = capacidades(p).map(c => precioDe(p, c)).filter(n => n !== null);
+  return { n: v.length ? Math.min(...v) : null, desde: capacidades(p).length > 1 };
+}
+function contar(el, valor) {
+  cancelAnimationFrame(el._raf);
+  const previo = el._valor; el._valor = valor;
+  if (valor === null) { el.innerHTML = marcar(CONFIG.textoSinPrecio); return; }
+  if (previo === null || previo === undefined || previo === valor || calma()) { el.textContent = dinero(valor); return; }
+  const inicio = performance.now();
+  const paso = t => {
+    const x = limitar((t - inicio) / 550, 0, 1), e = 1 - Math.pow(1 - x, 3);
+    el.textContent = dinero(Math.round(previo + (valor - previo) * e));
+    if (x < 1) el._raf = requestAnimationFrame(paso);
+  };
+  el._raf = requestAnimationFrame(paso);
+}
+
+/* ---------- Ilustraciones propias ---------- */
+const lente = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#0B161A" stroke="#A8B6BB" stroke-width="2"/><circle cx="${x}" cy="${y}" r="${r * .5}" fill="#1E343D"/><circle cx="${x - r * .28}" cy="${y - r * .3}" r="${r * .17}" fill="#B9D3DB"/>`;
+const flash = (x, y) => `<circle cx="${x}" cy="${y}" r="3.4" fill="#FFF3CF" stroke="#A8B6BB"/>`;
+const CAMARAS = {
+  uno: lente(60, 47, 12) + flash(82, 47),
+  pildora2: `<rect class="cc" x="45" y="31" width="31" height="60" rx="15.500"/>` + lente(60.5, 47, 10.5) + lente(60.5, 75, 10.5) + flash(88, 47),
+  cuadro2v: `<rect class="cc" x="44" y="30" width="54" height="56" rx="16"/>` + lente(60, 46, 10) + lente(60, 70, 10) + flash(84, 58),
+  cuadro2: `<rect class="cc" x="44" y="30" width="54" height="56" rx="16"/>` + lente(60, 46, 10.5) + lente(82, 70, 10.5) + flash(82, 46),
+  cuadro3: `<rect class="cc" x="43" y="29" width="59" height="60" rx="17"/>` + lente(59, 45, 11) + lente(59, 73, 11) + lente(85, 59, 11) + flash(85, 39),
+  barra1: `<rect class="cc" x="43" y="29" width="88" height="32" rx="16"/>` + lente(60, 45, 11) + flash(114, 45),
+  barra3: `<rect class="cc" x="42" y="28" width="90" height="56" rx="18"/>` + lente(59, 43, 10.500) + lente(59, 69, 10.500) + lente(82, 56, 10.500) + flash(116, 43)
+};
+function dibTelefono(p) {
+  const k = limitar(.94 + ((p.datos ? p.datos.pantalla : 6.1) - 6.1) * .11, .9, 1.04);
+  return `<g transform="translate(120 120) scale(${k}) translate(-120 -126)">
+    <rect class="c" x="36" y="20" width="102" height="206" rx="23"/>${CAMARAS[p.dibujo] || CAMARAS.uno}
+    <rect class="luz" x="36" y="20" width="102" height="206" rx="23"/>
+    <rect class="c" x="104" y="32" width="102" height="206" rx="23"/>
+    <rect x="109" y="37" width="92" height="196" rx="18.500" fill="#0B2C36"/>
+    <path d="M109 168c30-34 58 8 92-30v76.500a18.500 18.500 0 0 1-18.500 18.500h-55a18.500 18.500 0 0 1-18.500-18.500z" fill="#FFC61A"/>
+    <path d="M109 196c34-22 58 14 92-14v32.500a18.500 18.500 0 0 1-18.500 18.500h-55a18.500 18.500 0 0 1-18.500-18.500z" fill="#1B7C93"/>
+    <rect x="141" y="43" width="28" height="8" rx="4" fill="#030B0E"/></g>`;
+}
+const DIBUJOS = {
+  plegable: () => `<rect class="c" x="18" y="44" width="204" height="152" rx="18"/><rect x="24" y="50" width="192" height="140" rx="13" fill="#0B2C36"/>
+    <path d="M24 140c50-40 110 30 192-24v61a13 13 0 0 1-13 13H37a13 13 0 0 1-13-13z" fill="#FFC61A"/><path d="M24 168c60-26 120 18 192-16v25a13 13 0 0 1-13 13H37a13 13 0 0 1-13-13z" fill="#1B7C93"/>
+    <path d="M120 50v140" stroke="#fff" stroke-opacity=".28" stroke-width="3"/><circle cx="200" cy="62" r="4" fill="#030B0E"/>`,
+  notebook: () => `<rect class="c" x="36" y="48" width="168" height="118" rx="11"/><rect x="42" y="54" width="156" height="106" rx="6" fill="#0B2C36"/>
+    <path d="M42 122c44-32 92 22 156-20v52a6 6 0 0 1-6 6H48a6 6 0 0 1-6-6z" fill="#FFC61A"/><path d="M42 144c50-18 100 10 156-14v24a6 6 0 0 1-6 6H48a6 6 0 0 1-6-6z" fill="#1B7C93"/>
+    <path class="c" d="M12 168h216v5a13 13 0 0 1-13 13H25a13 13 0 0 1-13-13z"/><path d="M98 168h44c0 5-3 7-7 7h-30c-4 0-7-2-7-7z" fill="#000" fill-opacity=".2"/>`,
+  tablet: () => `<rect class="c" x="44" y="18" width="152" height="204" rx="17"/><rect x="53" y="27" width="134" height="186" rx="9" fill="#0B2C36"/>
+    <path d="M53 150c40-40 84 20 134-26v80a9 9 0 0 1-9 9H62a9 9 0 0 1-9-9z" fill="#FFC61A"/><path d="M53 182c44-24 90 16 134-16v38a9 9 0 0 1-9 9H62a9 9 0 0 1-9-9z" fill="#1B7C93"/><circle cx="120" cy="22.500" r="1.800" fill="#030B0E"/>`,
+  reloj: () => `<path d="M84 70l8-56h56l8 56zM84 170l8 56h56l8-56z" fill="#3C5A64"/><rect class="c" x="62" y="56" width="116" height="128" rx="34"/><rect class="c" x="177" y="94" width="9" height="28" rx="4"/>
+    <rect x="70" y="64" width="100" height="112" rx="27" fill="#071A20"/><circle cx="120" cy="120" r="36" fill="none" stroke="#1B7C93" stroke-width="8"/><path d="M120 84a36 36 0 1 1-33 50" fill="none" stroke="#FFC61A" stroke-width="8" stroke-linecap="round"/><path d="M120 120V99M120 120l14 9" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`,
+  auricular: () => { const uno = `<path class="c" d="M52 60c0-22 16-34 34-34 20 0 32 14 32 32 0 14-8 24-18 28v44c0 7-5 11-11 11s-11-4-11-11V88C62 86 52 76 52 60z"/><ellipse cx="66" cy="57" rx="8" ry="13" fill="#20363E" transform="rotate(-12 66 57)"/><rect x="82" y="124" width="14" height="6" rx="3" fill="#8FA5AC"/>`;
+    return `<g transform="translate(-14 -6)">${uno}</g><g transform="translate(254 -6) scale(-1 1)">${uno}</g><rect class="c" x="62" y="150" width="116" height="74" rx="30"/><path d="M62 176h116" stroke="#000" stroke-opacity=".2" stroke-width="2"/><circle cx="120" cy="192" r="3" fill="#2FA36B"/>`; },
+  vincha: () => `<path d="M58 134V104a62 62 0 0 1 124 0v30" fill="none" stroke="#5F757D" stroke-width="10" stroke-linecap="round"/><path class="cc" d="M76 62a62 62 0 0 1 88 0l-10 9a48 48 0 0 0-68 0z"/>
+    <rect class="c" x="32" y="118" width="52" height="86" rx="25"/><rect class="c" x="156" y="118" width="52" height="86" rx="25"/><rect x="78" y="126" width="15" height="70" rx="7.500" fill="#20363E"/><rect x="147" y="126" width="15" height="70" rx="7.500" fill="#20363E"/>`,
+  cargador: () => `<path d="M88 78V50M124 78V50" stroke="#8FA5AC" stroke-width="9" stroke-linecap="round"/><rect class="c" x="52" y="74" width="108" height="104" rx="24"/><rect x="92" y="166" width="28" height="8" rx="4" fill="#20363E"/>
+    <path d="M106 180v14c0 22 46 26 66 10s18-46 18-62" fill="none" stroke="#8FA5AC" stroke-width="7" stroke-linecap="round"/><rect class="c" x="182" y="112" width="17" height="32" rx="6"/><rect x="186" y="101" width="9" height="12" rx="3" fill="#8FA5AC"/>`,
+  magsafe: () => `<path d="M120 164c0 44 40 58 86 50" fill="none" stroke="#8FA5AC" stroke-width="8" stroke-linecap="round"/><circle cx="120" cy="100" r="70" fill="#A9B8BD"/><circle class="c" cx="120" cy="98" r="62"/><circle cx="120" cy="98" r="40" fill="none" stroke="#000" stroke-opacity=".1" stroke-width="3"/>`
+};
+const hexDe = (p, nombre) => (p.colores.find(c => c[0] === nombre) || p.colores[0])[1];
+/* Devuelve la foto del producto si está cargada; si no, el dibujo */
+function imagen(p, color) {
+  const src = (p.fotos && p.fotos[color]) || p.foto;
+  const svg = `<svg class="dib" viewBox="0 0 240 240" aria-hidden="true" focusable="false">${(DIBUJOS[p.dibujo] || dibTelefono)(p)}</svg>`;
+  return src ? `<img class="foto" src="${esc(src)}" alt="${esc(p.nombre)}" loading="lazy" data-foto><template>${svg}</template>` : svg;
+}
+/* Si una foto no existe, vuelve al dibujo */
+document.addEventListener("error", e => {
+  const t = e.target;
+  if (t.matches && t.matches("img[data-foto]")) { const m = t.nextElementSibling; if (m) t.replaceWith(m.content.cloneNode(true)); }
+}, true);
+
+/* ---------- Textos de la configuración ---------- */
+$$("[data-conf]").forEach(el => el.innerHTML = marcar(rellenar(N[el.dataset.conf] || "")));
+$("#ig").textContent = "@" + N.instagram;
+$("#ig").href = "https://www.instagram.com/" + encodeURIComponent(N.instagram) + "/";
+$("#pagos").innerHTML = N.pagos.map(x => `<li>${marcar(x)}</li>`).join("");
+$("#control").innerHTML = CONFIG.control.map(x => `<label><input type="checkbox"><span><b>${marcar(x.titulo)}</b><span>${marcar(x.texto)}</span></span></label>`).join("");
+$("#linea").innerHTML = `<span class="avance" aria-hidden="true"></span>` + CONFIG.pasos.map((x, i) => `<li><b aria-hidden="true">${i + 1}</b><h3>${marcar(x.titulo)}</h3><p>${marcar(rellenar(x.texto))}</p></li>`).join("");
+
+/* ---------- Tema claro / oscuro ---------- */
+const btnTema = $("#btn-tema");
+function aplicarTema(t) {
+  document.documentElement.dataset.tema = t;
+  btnTema.setAttribute("aria-pressed", t === "oscuro");
+  $('meta[name="theme-color"]').content = t === "oscuro" ? "#0A2730" : "#E6EDEF";
+}
+aplicarTema(document.documentElement.dataset.tema);
+btnTema.addEventListener("click", () => {
+  const t = document.documentElement.dataset.tema === "oscuro" ? "claro" : "oscuro";
+  guardado.escribir("pz-tema", t);
+  if (calma()) return aplicarTema(t);
+  if (!document.startViewTransition) {
+    document.documentElement.classList.add("tema-suave"); aplicarTema(t);
+    setTimeout(() => document.documentElement.classList.remove("tema-suave"), 500); return;
+  }
+  const r = btnTema.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+  const radio = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  const vt = document.startViewTransition(() => aplicarTema(t));
+  vt.ready.then(() => document.documentElement.animate(
+    { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radio}px at ${x}px ${y}px)`] },
+    { duration: 550, easing: "cubic-bezier(.4,0,.2,1)", pseudoElement: "::view-transition-new(root)" })).catch(() => {});
+});
+
+/* ---------- Menú en celular ---------- */
+const btnMenu = $("#btn-menu"), menu = $("#menu");
+function abrirMenu(si) { menu.classList.toggle("abierto", si); btnMenu.setAttribute("aria-expanded", si); }
+btnMenu.addEventListener("click", () => abrirMenu(!menu.classList.contains("abierto")));
+menu.addEventListener("click", e => { if (e.target.closest("a")) abrirMenu(false); });
+document.addEventListener("click", e => { if (!e.target.closest(".cabecera")) abrirMenu(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && menu.classList.contains("abierto")) { abrirMenu(false); btnMenu.focus(); } });
+
+/* ---------- Portada: título y teléfono 3D ---------- */
+(() => {
+  const h1 = $("#titulo");
+  h1.innerHTML = h1.textContent.trim().split(/\s+/).map((w, i) => `<span class="pal" aria-hidden="true"><span style="--i:${i}">${esc(w)}</span></span>`).join(" ");
+
+  const tel = $("#tel"), escena = $("#escena"), portada = $("#inicio");
+  let cantos = "";
+  for (let z = -11; z <= 11; z += 2) cantos += `<span class="canto${Math.abs(z) > 9 ? " borde" : ""}" style="--z:${z}px"></span>`;
+  const ahora = new Date();
+  tel.innerHTML = cantos + `<span class="frente"><span class="pantalla"><span class="isla"></span><span class="hora">${ahora.toLocaleTimeString("es-AR", { hour: "2-digit", minute: "2-digit", hour12: false })}</span><span class="dia">${ahora.toLocaleDateString("es-AR", { weekday: "long", day: "numeric", month: "long" })}</span><span class="aviso-tel"><b>${esc(N.nombre)}</b>¿Qué modelo te gustaría tener acá?</span></span></span>
+    <span class="dorso"><span class="modulo"><i style="left:9%;top:9%"></i><i style="left:9%;bottom:9%"></i><i style="right:9%;top:31%"></i></span></span>`;
+
+  let x = 6, y = calma() ? -26 : -205, mx = 6, my = -26, vuelta = 0, raf = 0, visible = true;
+  const dibujar = () => {
+    const ty = my + vuelta, k = calma() ? 1 : .09;
+    x += (mx - x) * k; y += (ty - y) * k;
+    tel.style.transform = `rotateX(${x.toFixed(2)}deg) rotateY(${y.toFixed(2)}deg)`;
+    raf = visible && Math.abs(mx - x) + Math.abs(ty - y) > .05 ? requestAnimationFrame(dibujar) : 0;
+  };
+  const mover = () => { if (!raf) raf = requestAnimationFrame(dibujar); };
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible) mover(); }).observe(escena);
+  mover();
+
+  portada.addEventListener("pointermove", e => {
+    if (e.pointerType !== "mouse" || calma()) return;
+    const r = tel.parentElement.getBoundingClientRect();
+    my = limitar((e.clientX - (r.left + r.width / 2)) / innerWidth, -.7, .7) * 95;
+    mx = limitar((e.clientY - (r.top + r.height / 2)) / innerHeight, -.6, .6) * -38;
+    mover();
+  });
+  /* Con el dedo: deslizar para girar */
+  let dedo = null, arrastro = false;
+  escena.addEventListener("pointerdown", e => { arrastro = false; if (e.pointerType !== "mouse") dedo = { id: e.pointerId, x: e.clientX, y: e.clientY }; });
+  addEventListener("pointermove", e => {
+    if (!dedo || e.pointerId !== dedo.id) return;
+    const dx = e.clientX - dedo.x, dy = e.clientY - dedo.y;
+    if (Math.abs(dx) + Math.abs(dy) > 5) arrastro = true;
+    my += dx * .75; mx = limitar(mx - dy * .25, -28, 28); dedo.x = e.clientX; dedo.y = e.clientY; mover();
+  });
+  const soltar = () => { dedo = null; };
+  addEventListener("pointerup", soltar); addEventListener("pointercancel", soltar);
+  tel.addEventListener("click", () => { if (arrastro) { arrastro = false; return; } vuelta += 180; mover(); });
+})();
+
+/* ---------- Inclinación 3D al pasar el cursor ---------- */
+function inclinar(zona, destino, fuerza) {
+  zona.addEventListener("pointermove", e => {
+    if (e.pointerType !== "mouse" || calma()) return;
+    const r = zona.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+    destino.classList.add("activa");
+    destino.style.setProperty("--ry", ((px - .5) * fuerza).toFixed(1) + "deg");
+    destino.style.setProperty("--rx", ((.5 - py) * fuerza).toFixed(1) + "deg");
+    destino.style.setProperty("--mx", (px * 100).toFixed(0) + "%");
+    destino.style.setProperty("--my", (py * 100).toFixed(0) + "%");
+  });
+  zona.addEventListener("pointerleave", () => { destino.classList.remove("activa"); destino.style.setProperty("--rx", "0deg"); destino.style.setProperty("--ry", "0deg"); });
+}
+
+/* ---------- Catálogo ---------- */
+const filtro = { categoria: "", condicion: "", todos: false }, TOPE = 8;
+const grilla = $("#grilla");
+function precioHTML(p) {
+  const { n, desde } = precioDesde(p);
+  return n === null ? marcar(CONFIG.textoSinPrecio) : (desde ? "Desde " : "") + dinero(n);
+}
+grilla.innerHTML = PRODUCTOS.map(p => `<li data-id="${esc(p.id)}"><article class="tarjeta" style="--c:${esc(p.colores[0][1])}">
+  <div class="t-dib">${imagen(p, p.colores[0][0])}</div>
+  <div class="t-info"><h3>${esc(p.nombre)}</h3><p class="cond">${esc(p.condicion)}</p><p class="t-precio">${precioHTML(p)}</p>
+  <button type="button" data-elegir="${esc(p.id)}">Elegir<span class="oculto"> ${esc(p.nombre)} ${esc(p.condicion.toLowerCase())}</span></button></div></article></li>`).join("");
+const items = $$("li", grilla);
+items.forEach(li => inclinar(li, li.firstElementChild, 16));
+
+const chips = (cont, clave, ops) => {
+  cont.innerHTML = ops.map(([v, t]) => `<button class="chip" type="button" data-v="${esc(v)}" aria-pressed="${v === ""}">${esc(t)}</button>`).join("");
+  cont.addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    filtro[clave] = b.dataset.v; filtro.todos = false;
+    $$(".chip", cont).forEach(c => c.setAttribute("aria-pressed", c === b));
+    filtrar(true);
+  });
+};
+chips($("#f-categoria"), "categoria", [["", "Todo"], ...Object.entries(CONFIG.categorias)]);
+chips($("#f-condicion"), "condicion", [["", "Sellados y usados"], ["Sellado", "Solo sellados"], ["Usado", "Solo usados"]]);
+
+function filtrar(animar) {
+  const antes = new Map(items.filter(l => !l.hidden).map(l => [l, l.getBoundingClientRect()]));
+  const pasan = items.filter(l => { const p = porId(l.dataset.id); return (!filtro.categoria || p.categoria === filtro.categoria) && (!filtro.condicion || p.condicion === filtro.condicion); });
+  const ver = new Set(filtro.todos ? pasan : pasan.slice(0, TOPE));
+  items.forEach(l => l.hidden = !ver.has(l));
+  const resto = pasan.length - ver.size;
+  $("#btn-mas").parentElement.hidden = !resto && pasan.length > 0;
+  $("#btn-mas").textContent = pasan.length ? `Ver ${resto} más` : "No hay productos así. Ver todo";
+  if (!animar) return;
+  $("#cuenta").textContent = pasan.length === 1 ? "1 producto" : pasan.length + " productos";
+  if (calma()) return;
+  let n = 0;
+  ver.forEach(l => {
+    l.getAnimations().forEach(a => a.cancel());
+    const a = antes.get(l), d = l.getBoundingClientRect(), op = { duration: 480, easing: "cubic-bezier(.2,.8,.2,1)" };
+    if (a) { const dx = a.left - d.left, dy = a.top - d.top; if (dx || dy) l.animate([{ transform: `translate(${dx}px,${dy}px)` }, { transform: "none" }], op); }
+    else l.animate([{ opacity: 0, transform: "scale(.86)" }, { opacity: 1, transform: "none" }], { ...op, delay: Math.min(n++ * 30, 240), fill: "backwards" });
+  });
+}
+$("#btn-mas").addEventListener("click", () => {
+  if (!items.some(l => !l.hidden)) { filtro.categoria = filtro.condicion = ""; $$(".filtros .chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.v === "")); filtrar(true); return; }
+  const previos = items.filter(l => !l.hidden).length;
+  filtro.todos = true; filtrar(true);
+  const sig = items.filter(l => !l.hidden)[previos]; if (sig) $("button", sig).focus({ preventScroll: true });
+});
+filtrar(false);
+
+/* ---------- Configurador ---------- */
+const sel = { p: null, color: "", cap: "", extras: new Set() };
+const grupos = ids => {
+  const g = {};
+  ids.forEach(p => { const k = CONFIG.categorias[p.categoria] + (p.categoria === "iphone" ? (p.condicion === "Usado" ? " usados" : " sellados") : ""); (g[k] ||= []).push(p); });
+  return Object.entries(g).map(([k, v]) => `<optgroup label="${esc(k)}">${v.map(p => `<option value="${esc(p.id)}">${esc(p.nombre)}${p.condicion === "Usado" ? " (usado)" : ""}</option>`).join("")}</optgroup>`).join("");
+};
+$("#c-modelo").innerHTML = grupos(PRODUCTOS);
+inclinar($("#mesa"), $("#mesa-dib"), 34);
+
+function elegirModelo(id) {
+  const p = porId(id); if (!p) return;
+  sel.p = p; sel.color = p.colores[0][0]; sel.cap = capacidades(p)[0] || "";
+  $("#c-modelo").value = p.id;
+  $("#c-colores").innerHTML = p.colores.map((c, i) => `<label class="muestra" title="${esc(c[0])}"><input type="radio" name="color" value="${esc(c[0])}" ${i ? "" : "checked"}><i style="--m:${esc(c[1])}"></i><span class="oculto">${esc(c[0])}</span></label>`).join("");
+  $("#fs-cap").hidden = !p.precios;
+  $("#c-cap-tit").textContent = p.etiqueta || "Capacidad";
+  $("#c-caps").innerHTML = capacidades(p).map((c, i) => `<label class="pildora"><input type="radio" name="cap" value="${esc(c)}" ${i ? "" : "checked"}><span>${marcar(c)}</span></label>`).join("");
+  const ex = CONFIG.sugeridos.filter(s => s.para.includes(p.categoria) && !s.excepto.includes(p.id) && porId(s.id));
+  sel.extras = new Set([...sel.extras].filter(x => ex.some(s => s.id === x)));
+  $("#fs-extras").hidden = !ex.length;
+  $("#c-extras").innerHTML = ex.map(s => { const a = porId(s.id); return `<label class="extra"><input type="checkbox" name="extra" value="${esc(a.id)}" ${sel.extras.has(a.id) ? "checked" : ""}><span>${esc(a.nombre)}</span><span>${precioHTML(a)}</span></label>`; }).join("");
+  $("#mesa-dib").innerHTML = imagen(p, sel.color);
+  if (!calma()) $("#mesa-dib").firstElementChild.animate([{ transform: "translateY(24px) scale(.88)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 450, easing: "cubic-bezier(.2,.8,.2,1)" });
+  pintarConfig();
+}
+function pintarConfig() {
+  const p = sel.p;
+  $("#mesa").style.setProperty("--c", hexDe(p, sel.color));
+  $("#c-color-txt").innerHTML = marcar(sel.color);
+  $("#c-nombre").textContent = p.nombre;
+  $("#c-detalle").textContent = [p.condicion, falta(sel.color) ? "" : sel.color, falta(sel.cap) ? "" : sel.cap].filter(Boolean).join(", ");
+  const base = precioDe(p, sel.cap), extras = [...sel.extras].map(id => precioDesde(porId(id)).n);
+  const suma = extras.reduce((a, n) => a + (n || 0), 0);
+  contar($("#c-precio"), base === null ? null : base + suma);
+  const nota = $("#c-extra"), sin = extras.filter(n => n === null).length;
+  nota.hidden = !extras.length;
+  nota.textContent = !extras.length ? "" : `con ${extras.length} ${extras.length === 1 ? "accesorio" : "accesorios"}` + (sin && base !== null ? `, ${sin} con precio a confirmar` : "");
+}
+$("#c-modelo").addEventListener("change", e => elegirModelo(e.target.value));
+$("#form-config").addEventListener("change", e => {
+  const t = e.target;
+  if (t.name === "color") {
+    sel.color = t.value;
+    if (sel.p.fotos || sel.p.foto) $("#mesa-dib").innerHTML = imagen(sel.p, sel.color);
+    else if (!calma()) $("#mesa-dib").firstElementChild.animate([{ transform: "none" }, { transform: "perspective(900px) rotateY(16deg)" }, { transform: "none" }], { duration: 500, easing: "ease-in-out" });
+  }
+  else if (t.name === "cap") sel.cap = t.value;
+  else if (t.name === "extra") t.checked ? sel.extras.add(t.value) : sel.extras.delete(t.value);
+  else return;
+  pintarConfig();
+  const n = $("#c-precio")._valor;
+  $("#c-vivo").textContent = n === null ? "" : "Precio: " + dinero(n);
+});
+$("#form-config").addEventListener("submit", e => {
+  e.preventDefault();
+  agregar(sel.p.id, sel.color, sel.cap);
+  const extras = [...sel.extras];
+  extras.forEach(id => { const a = porId(id); agregar(id, a.colores[0][0], capacidades(a)[0] || ""); });
+  sel.extras.clear(); $$("#c-extras input").forEach(i => i.checked = false); pintarConfig();
+  actualizarPedido();
+  tostada(extras.length ? `Agregaste ${sel.p.nombre} y ${extras.length} ${extras.length === 1 ? "accesorio" : "accesorios"}` : `Agregaste ${sel.p.nombre}`);
+});
+function irAConfigurar(id) {
+  elegirModelo(id);
+  $("#configurador").scrollIntoView({ behavior: calma() ? "auto" : "smooth" });
+  $("#t-config").focus({ preventScroll: true });
+}
+document.addEventListener("click", e => { const b = e.target.closest("[data-elegir]"); if (b) irAConfigurar(b.dataset.elegir); });
+
+/* ---------- Pedido ---------- */
+let pedido = [];
+const CLAVE = "pz-pedido", MAX = 10;
+(() => {
+  const crudo = guardado.leer(CLAVE);
+  if (!crudo) return;
+  try {
+    const d = JSON.parse(crudo);
+    if (Array.isArray(d)) pedido = d.filter(i => { const p = i && porId(i.id); return p && p.colores.some(c => c[0] === i.color) && (p.precios ? i.cap in p.precios : true); })
+      .map(i => ({ id: i.id, color: i.color, cap: p_cap(i), cant: limitar(parseInt(i.cant, 10) || 1, 1, MAX) }));
+  } catch (e) { pedido = []; }
+})();
+function p_cap(i) { return porId(i.id).precios ? i.cap : ""; }
+function agregar(id, color, cap) {
+  const y = pedido.find(i => i.id === id && i.color === color && i.cap === cap);
+  if (y) y.cant = Math.min(MAX, y.cant + 1); else pedido.push({ id, color, cap, cant: 1 });
+}
+function totales() {
+  let total = 0, sin = 0, cant = 0;
+  pedido.forEach(i => { const n = precioDe(porId(i.id), i.cap); cant += i.cant; n === null ? sin++ : total += n * i.cant; });
+  return { total, sin, cant };
+}
+function textoTotal() {
+  const { total, sin } = totales();
+  if (!pedido.length) return dinero(0);
+  if (!total) return "A confirmar";
+  return dinero(total) + (sin ? " + productos a confirmar" : "");
+}
+const detalle = i => { const p = porId(i.id); return [p.condicion, falta(i.color) ? "Color a confirmar" : i.color, !i.cap ? "" : falta(i.cap) ? (p.etiqueta || "Capacidad") + " a confirmar" : i.cap].filter(Boolean).join(", "); };
+const importe = i => { const n = precioDe(porId(i.id), i.cap); return n === null ? "A confirmar" : dinero(n * i.cant); };
+
+function mensajeWhatsApp() {
+  if (!pedido.length) return `Hola ${N.nombre}, quiero hacer una consulta.`;
+  const lineas = pedido.map((i, k) => {
+    const p = porId(i.id), l = [`${k + 1}. *${p.nombre}* (${p.condicion.toLowerCase()})`, `   Color: ${falta(i.color) ? "a confirmar" : i.color}`];
+    if (i.cap) l.push(`   ${p.etiqueta || "Capacidad"}: ${falta(i.cap) ? "a confirmar" : i.cap}`);
+    l.push(`   Cantidad: ${i.cant}`, `   Precio: ${importe(i).toLowerCase().replace("us$", "US$")}`);
+    return l.join("\n");
+  });
+  return `Hola ${N.nombre}, quiero hacer este encargo:\n\n${lineas.join("\n\n")}\n\n*Total estimado: ${textoTotal().replace("A confirmar", "a confirmar")}*\n\n¿Me confirman stock, precio y plazo?`;
+}
+function actualizarPedido() {
+  guardado.escribir(CLAVE, JSON.stringify(pedido));
+  pintarPedido();
+}
+function pintarPedido() {
+  $("#aviso-guardado").hidden = guardado.ok;
+  const { cant } = totales(), total = textoTotal(), vacio = !pedido.length;
+  const cont = $("#contador");
+  if (cont.textContent !== String(cant) && !calma()) cont.animate([{ transform: "scale(1.5)" }, { transform: "none" }], { duration: 350, easing: "ease-out" });
+  cont.textContent = cant;
+  $("#p-total").textContent = $("#r-total").textContent = total;
+  $("#r-cant").textContent = cant === 1 ? "1 producto" : cant + " productos";
+  $("#p-lista").innerHTML = vacio
+    ? `<div class="vacio-p"><p>Todavía no agregaste nada. Elegí un modelo y lo armamos.</p><button class="boton boton-linea" type="button" id="ir-armar">Armá tu pedido</button></div>`
+    : `<ul>${pedido.map((i, k) => { const p = porId(i.id); return `<li class="p-item"><div class="p-mini" style="--c:${esc(hexDe(p, i.color))}">${imagen(p, i.color)}</div>
+      <div><h3>${esc(p.nombre)}</h3><p>${esc(detalle(i))}</p></div>
+      <div class="p-pie"><div class="cant" role="group" aria-label="Cantidad de ${esc(p.nombre)}"><button type="button" data-k="${k}" data-op="menos" aria-label="Restar uno" ${i.cant < 2 ? "disabled" : ""}>−</button><output>${i.cant}</output><button type="button" data-k="${k}" data-op="mas" aria-label="Sumar uno" ${i.cant >= MAX ? "disabled" : ""}>+</button></div>
+      <button class="enlace" type="button" data-k="${k}" data-op="quitar">Quitar<span class="oculto"> ${esc(p.nombre)}</span></button><strong>${importe(i)}</strong></div></li>`; }).join("")}</ul>`;
+  $("#r-cuerpo").innerHTML = vacio ? `<p class="vacio">Acá vas a ver tu pedido cuando agregues productos.</p>`
+    : `<ul>${pedido.map(i => `<li><span><b>${i.cant} × ${esc(porId(i.id).nombre)}</b><small>${esc(detalle(i))}</small></span><span>${importe(i)}</span></li>`).join("")}</ul>`;
+  $("#cierre-txt").textContent = vacio ? "Si ya sabés qué querés, escribinos. Si preferís, armá el pedido y lo mandás con todos los datos." : "Mandanos el pedido y te confirmamos stock, precio final y plazo.";
+  const url = `https://wa.me/${N.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(mensajeWhatsApp())}`;
+  $$("[data-wa]").forEach(a => { a.href = url; $("span", a).textContent = vacio ? "Consultar por WhatsApp" : "Enviar pedido por WhatsApp"; });
+}
+$("#p-lista").addEventListener("click", e => {
+  if (e.target.closest("#ir-armar")) { cerrarPanel(); irAConfigurar(sel.p.id); return; }
+  const b = e.target.closest("[data-op]"); if (!b) return;
+  const k = +b.dataset.k, op = b.dataset.op;
+  if (op === "quitar") pedido.splice(k, 1); else pedido[k].cant = limitar(pedido[k].cant + (op === "mas" ? 1 : -1), 1, MAX);
+  actualizarPedido();
+  /* Mantiene el foco del teclado en su lugar */
+  const f = op === "quitar" ? $(`[data-op="quitar"][data-k="${Math.min(k, pedido.length - 1)}"]`) : $(`[data-op="${op}"][data-k="${k}"]:not(:disabled)`) || $(`[data-op="${op === "mas" ? "menos" : "mas"}"][data-k="${k}"]`);
+  (f || $("#t-panel")).focus();
+});
+
+const panel = $("#panel");
+let origenPanel = null, cierrePanel = 0;
+function abrirPanel(e) {
+  clearTimeout(cierrePanel); ocultarTostada(); abrirMenu(false);
+  origenPanel = e && !e.currentTarget.closest(".tostada") ? e.currentTarget : $(".btn-pedido");
+  if (!panel.open) panel.showModal();
+  document.documentElement.style.overflow = "hidden";
+  panel.getBoundingClientRect(); panel.classList.add("abierto"); $("#t-panel").focus();
+}
+function cerrarPanel() {
+  panel.classList.remove("abierto"); document.documentElement.style.overflow = "";
+  const fin = () => { panel.close(); if (document.activeElement === document.body || panel.contains(document.activeElement)) origenPanel && origenPanel.focus({ preventScroll: true }); };
+  calma() ? fin() : cierrePanel = setTimeout(fin, 330);
+}
+$$("[data-abrir-pedido]").forEach(b => b.addEventListener("click", abrirPanel));
+$("#cerrar-panel").addEventListener("click", cerrarPanel);
+panel.addEventListener("cancel", e => { e.preventDefault(); cerrarPanel(); });
+panel.addEventListener("click", e => { if (e.target === panel && e.clientX < panel.getBoundingClientRect().left) cerrarPanel(); });
+
+let relojTostada = 0;
+function tostada(t) { $("#tostada-txt").textContent = t; $("#tostada").classList.add("ver"); clearTimeout(relojTostada); relojTostada = setTimeout(ocultarTostada, 5000); }
+function ocultarTostada() { $("#tostada").classList.remove("ver"); }
+
+/* ---------- Test ---------- */
+const IPHONES = PRODUCTOS.filter(p => p.categoria === "iphone" && p.datos);
+const potencia = p => (parseInt(p.datos.chip.replace(/\D*/, ""), 10) || 0) + (/Pro/.test(p.datos.chip) ? .5 : 0);
+const PREGUNTAS = [
+  { t: "¿Para qué lo vas a usar más?", o: [["basico", "Chat, redes y llamadas"], ["fotos", "Sacar fotos y grabar videos"], ["potencia", "Juegos, edición o trabajo pesado"], ["bateria", "Estoy todo el día afuera y necesito batería"]] },
+  { t: "¿Cómo venís de presupuesto?", o: [[1, "Quiero gastar lo menos posible, un usado me sirve"], [2, "Busco un equilibrio"], [3, "Quiero lo mejor, aunque cueste más"]] },
+  { t: "¿Qué le pedís a la cámara?", o: [[0, "Que saque bien y listo"], [1, "Buen detalle y fotos bien amplias"], [2, "Zoom para acercarme de verdad"]] },
+  { t: "¿Qué tamaño te queda cómodo?", o: [[6.1, "Compacto, para usar con una mano"], [6.3, "Intermedio"], [6.8, "Grande, para ver series y leer"], [0, "Me da igual"]] }
+];
+let resp = [], pasoTest = 0;
+function puntaje(p, [uso, pres, cam, tam]) {
+  const d = p.datos;
+  let s = -Math.abs(p.nivel - pres) * 4 + potencia(p) * .1;
+  if (uso === "basico") s -= p.nivel * .5;
+  if (uso === "fotos") s += d.lentes * .8 + d.zoom * .2 + (d.camara >= 48 ? .8 : 0);
+  if (uso === "potencia") s += potencia(p) * .6;
+  if (uso === "bateria") s += d.video / 6;
+  if (cam === 1) s += (d.lentes > 1 ? 2 : -2) + (d.camara >= 48 ? 1 : 0);
+  if (cam === 2) s += d.zoom >= 3 ? 4 : -(3 - d.zoom) * 1.5;
+  if (tam) s -= Math.abs(d.pantalla - tam) * 6;
+  return s;
+}
+const recomendar = r => IPHONES.map(p => ({ p, s: puntaje(p, r) })).sort((a, b) => b.s - a.s).map(x => x.p);
+const num = n => String(n).replace(".", ",");
+function motivos(p, [uso, pres, cam, tam]) {
+  const d = p.datos, m = [];
+  m.push([p.condicion === "Usado" ? "Es usado, así que cuesta menos que uno sellado del mismo modelo." : "Viene sellado, sin uso."]);
+  if (uso === "bateria") m.push([`Hasta ${d.video} horas de video, según Apple.`]);
+  if (uso === "potencia") m.push([`Tiene el chip ${d.chip}.`]);
+  if (uso === "basico") m.push([`Con el chip ${d.chip} te sobra para el uso de todos los días.`]);
+  if (cam === 2) m.push(d.zoom >= 3 ? [`Zoom de ${d.zoom}x con calidad óptica.`] : ["No tiene teleobjetivo: para más zoom tenés que ir a un modelo Pro.", 1]);
+  else if (cam === 1 || uso === "fotos") m.push([`Cámara principal de ${d.camara} MP y ${d.lentes} ${d.lentes === 1 ? "lente" : "lentes"} atrás.`]);
+  if (tam) m.push(Math.abs(d.pantalla - tam) <= .3 ? [`Pantalla de ${num(d.pantalla)} pulgadas, del tamaño que buscás.`] : [`La pantalla es de ${num(d.pantalla)} pulgadas, distinta de lo que pediste.`, 1]);
+  if (p.nivel > pres) m.push(["Está un escalón arriba del presupuesto que marcaste.", 1]);
+  return m;
+}
+function pintarTest(foco) {
+  const c = $("#t-cuerpo"), n = PREGUNTAS.length, b = $("#t-barra");
+  b.setAttribute("aria-valuenow", Math.min(pasoTest, n));
+  b.firstElementChild.style.transform = `scaleX(${pasoTest / n})`;
+  if (pasoTest < n) {
+    const q = PREGUNTAS[pasoTest];
+    c.innerHTML = `<p>Pregunta ${pasoTest + 1} de ${n}</p><h3 tabindex="-1">${q.t}</h3><div class="opciones">${q.o.map(([v, t], i) => `<button type="button" class="opcion" data-i="${i}" ${resp[pasoTest] === v ? 'aria-pressed="true"' : ""}>${t}</button>`).join("")}</div>${pasoTest ? '<button type="button" class="enlace" data-t="atras">Volver a la anterior</button>' : ""}`;
+  } else {
+    const [p, otro] = recomendar(resp);
+    c.innerHTML = `<p>Listo</p><div class="resultado" style="--c:${esc(p.colores[0][1])}"><div class="r-dib">${imagen(p, p.colores[0][0])}</div><div>
+      <p>Para vos</p><h3 tabindex="-1">${esc(p.nombre)}${p.condicion === "Usado" ? " usado" : ""}</h3>
+      <ul>${motivos(p, resp).map(([t, ojo]) => `<li${ojo ? ' class="ojo"' : ""}>${esc(t)}</li>`).join("")}</ul>
+      <div class="acciones"><button class="boton boton-cinta" type="button" data-elegir="${esc(p.id)}">Configurar este</button>${otro ? `<button class="boton boton-linea" type="button" data-t="comparar" data-a="${esc(p.id)}" data-b="${esc(otro.id)}">Comparar con ${esc(otro.nombre)}${otro.condicion === "Usado" ? " usado" : ""}</button>` : ""}</div></div></div>
+      <button type="button" class="enlace" data-t="reiniciar">Hacer el test de nuevo</button>`;
+    confeti($(".resultado"));
+  }
+  if (!calma() && foco) c.animate([{ opacity: 0, transform: "translateX(24px)" }, { opacity: 1, transform: "none" }], { duration: 320, easing: "cubic-bezier(.2,.8,.2,1)" });
+  if (foco) $("h3", c).focus({ preventScroll: true });
+}
+$("#t-cuerpo").addEventListener("click", e => {
+  const o = e.target.closest(".opcion"), t = e.target.closest("[data-t]");
+  if (o) { resp[pasoTest] = PREGUNTAS[pasoTest].o[+o.dataset.i][0]; pasoTest++; pintarTest(true); }
+  else if (t && t.dataset.t === "atras") { pasoTest--; pintarTest(true); }
+  else if (t && t.dataset.t === "reiniciar") { resp = []; pasoTest = 0; pintarTest(true); }
+  else if (t && t.dataset.t === "comparar") { $("#d-a").value = t.dataset.a; $("#d-b").value = t.dataset.b; comparar(); $("#comparador").scrollIntoView({ behavior: calma() ? "auto" : "smooth" }); }
+});
+function confeti(desde) {
+  if (calma()) return;
+  const cv = document.createElement("canvas"); cv.className = "confeti"; cv.setAttribute("aria-hidden", "true"); document.body.append(cv);
+  const e = Math.min(devicePixelRatio || 1, 2), W = innerWidth, H = innerHeight, g = cv.getContext("2d");
+  if (!g) { cv.remove(); return; }
+  cv.width = W * e; cv.height = H * e; g.scale(e, e);
+  const r = desde.getBoundingClientRect(), cx = r.left + r.width / 2, cy = limitar(r.top + 90, 90, H - 60), col = ["#0C2A33", "#1B7C93", "#F9FBFB", "#FF6B4A", "#7DD0E0"];
+  const ps = Array.from({ length: 110 }, (_, i) => { const a = -Math.PI / 2 + (Math.random() - .5) * 2.5, v = 6 + Math.random() * 11; return { x: cx, y: cy, vx: Math.cos(a) * v, vy: Math.sin(a) * v, w: 6 + Math.random() * 6, h: 12 + Math.random() * 10, r: Math.random() * 6, vr: (Math.random() - .5) * .3, c: col[i % col.length] }; });
+  const t0 = performance.now(); let ant = t0;
+  const paso = t => {
+    const f = Math.min((t - ant) / 16.7, 3), v = t - t0; ant = t; g.clearRect(0, 0, W, H); g.globalAlpha = limitar((2400 - v) / 600, 0, 1);
+    ps.forEach(p => { p.vy += .32 * f; p.vx *= Math.pow(.985, f); p.x += p.vx * f; p.y += p.vy * f; p.r += p.vr * f; g.save(); g.translate(p.x, p.y); g.rotate(p.r); g.scale(1, Math.cos(p.r * 2)); g.fillStyle = p.c; g.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); g.restore(); });
+    v < 2400 ? requestAnimationFrame(paso) : cv.remove();
+  };
+  requestAnimationFrame(paso);
+}
+
+/* ---------- Comparador ---------- */
+const enGB = c => { const n = parseFloat(c); return /TB/i.test(c) ? n * 1024 : n || 0; };
+const capMax = p => capacidades(p).reduce((a, c) => enGB(c) > enGB(a) ? c : a, capacidades(p)[0] || "");
+const FILAS = [
+  { t: "Pantalla", v: p => p.datos.pantalla, f: p => num(p.datos.pantalla) + " pulgadas" },
+  { t: "Batería, reproducción de video", v: p => p.datos.video, f: p => `hasta ${p.datos.video} h` },
+  { t: "Cámara principal", v: p => p.datos.camara, f: p => p.datos.camara + " MP" },
+  { t: "Lentes traseros", v: p => p.datos.lentes, f: p => p.datos.lentes },
+  { t: "Zoom con calidad óptica", v: p => p.datos.zoom, f: p => p.datos.zoom > 1 ? p.datos.zoom + "x" : "Sin acercamiento" },
+  { t: "Peso", v: p => p.datos.peso, f: p => p.datos.peso + " g" },
+  { t: "Capacidad máxima", v: p => enGB(capMax(p)), f: p => capMax(p) },
+  { t: "Chip", f: p => p.datos.chip },
+  { t: "Conector", f: p => p.datos.conector },
+  { t: "Condición", f: p => p.condicion },
+  { t: "Precio", f: p => precioHTML(p), html: true }
+];
+FILAS.forEach(f => { if (f.v) f.max = Math.max(...IPHONES.map(f.v)); });
+$("#d-filas").innerHTML = FILAS.map(f => `<div class="fila${f.v ? "" : " texto"}"><h3>${f.t}</h3>${["a", "b"].map(l => `<div><p class="valor"><span class="oculto" data-n="${l}"></span><span data-v="${l}"></span></p>${f.v ? `<div class="riel" aria-hidden="true"><div class="${l}"></div></div>` : ""}</div>`).join("")}</div>`).join("");
+$("#d-a").innerHTML = $("#d-b").innerHTML = grupos(IPHONES);
+function comparar() {
+  const par = { a: porId($("#d-a").value), b: porId($("#d-b").value) };
+  $$(".fila").forEach((el, i) => ["a", "b"].forEach(l => {
+    const f = FILAS[i], p = par[l];
+    $(`[data-n="${l}"]`, el).textContent = p.nombre + ": ";
+    $(`[data-v="${l}"]`, el).innerHTML = f.html ? f.f(p) : esc(f.f(p));
+    if (f.v) $(".riel ." + l, el).style.setProperty("--v", (f.v(p) / f.max).toFixed(3));
+  }));
+  ["a", "b"].forEach(l => {
+    const p = par[l], d = $("#d-dib-" + l);
+    if (d.dataset.id !== p.id) { d.dataset.id = p.id; d.style.setProperty("--c", p.colores[0][1]); d.innerHTML = imagen(p, p.colores[0][0]); if (!calma()) d.animate([{ opacity: 0, transform: "scale(.9)" }, { opacity: 1, transform: "none" }], { duration: 350, easing: "ease-out" }); }
+    const b = $("#d-elegir-" + l); b.textContent = `Elegir ${p.nombre}`; b.dataset.elegir = p.id;
+  });
+  const { a, b } = par, x = a.datos, y = b.datos, dif = [];
+  if (a === b) { $("#d-frase").textContent = "Elegiste el mismo modelo dos veces. Cambiá uno para ver las diferencias."; return; }
+  if (x.video !== y.video) dif.push(`${Math.abs(x.video - y.video)} h ${x.video > y.video ? "más" : "menos"} de video`);
+  if (x.peso !== y.peso) dif.push(`${Math.abs(x.peso - y.peso)} g ${x.peso > y.peso ? "más" : "menos"} de peso`);
+  if (x.pantalla !== y.pantalla) dif.push(`${num(Math.abs(x.pantalla - y.pantalla).toFixed(1))} pulgadas ${x.pantalla > y.pantalla ? "más" : "menos"} de pantalla`);
+  const nom = p => p.nombre + (a.nombre === b.nombre ? " " + p.condicion.toLowerCase() : "");
+  $("#d-frase").textContent = dif.length ? `Frente al ${nom(b)}, el ${nom(a)} tiene ${enLista(dif)}.` : `El ${nom(a)} y el ${nom(b)} coinciden en pantalla, batería y peso.`;
+}
+$("#d-a").value = porId("iphone-17") ? "iphone-17" : IPHONES[0].id;
+$("#d-b").value = porId("iphone-15-u") ? "iphone-15-u" : IPHONES[IPHONES.length - 1].id;
+["#d-a", "#d-b"].forEach(s => $(s).addEventListener("change", comparar));
+new IntersectionObserver((es, ob) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("visto"); ob.unobserve(e.target); } }), { threshold: .12 }).observe($("#d-filas"));
+
+/* ---------- Línea de tiempo ---------- */
+(() => {
+  const l = $("#linea"), pasos = $$("li", l); let pend = false;
+  const medir = () => {
+    pend = false;
+    const r = l.getBoundingClientRect(), p = calma() ? 1 : limitar((innerHeight * .68 - r.top) / r.height, 0, 1);
+    l.style.setProperty("--p", p.toFixed(4));
+    pasos.forEach(s => s.classList.toggle("hecho", p * r.height >= s.offsetTop + 8));
+  };
+  const alMover = () => { if (!pend) { pend = true; requestAnimationFrame(medir); } };
+  new IntersectionObserver(([e]) => { alMover(); (e.isIntersecting ? addEventListener : removeEventListener)("scroll", alMover, { passive: true }); }).observe(l);
+  addEventListener("resize", alMover, { passive: true });
+})();
+
+/* ---------- Preguntas frecuentes ---------- */
+$("#faq").innerHTML = CONFIG.preguntas.map((x, i) => `<div class="pregunta"><h3><button type="button" aria-expanded="false" aria-controls="r${i}" id="p${i}"><span>${marcar(x.p)}</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M10 2v16M2 10h16"/></svg></button></h3><div class="resp" id="r${i}" role="region" aria-labelledby="p${i}"><div><p>${marcar(rellenar(x.r))}</p></div></div></div>`).join("");
+$("#faq").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const si = b.getAttribute("aria-expanded") !== "true";
+  b.setAttribute("aria-expanded", si); document.getElementById(b.getAttribute("aria-controls")).classList.toggle("abierta", si);
+});
+
+/* ---------- Arranque ---------- */
+elegirModelo((porId("iphone-17") || PRODUCTOS[0]).id);
+pintarTest(false);
+comparar();
+pintarPedido();
+</script>
+</body>
+</html>
